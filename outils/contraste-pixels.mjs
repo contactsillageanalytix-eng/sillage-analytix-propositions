@@ -41,9 +41,12 @@ const items = await p.evaluate(() => {
     if (cs.webkitTextFillColor && cs.webkitTextFillColor.includes('0)')) color = null; // texte en dégradé : mesuré à part
     // zones réellement couvertes par les lignes de texte (pas le cadre de l'élément ni ses coins arrondis)
     const rects = [];
+    /* parties masquees par un parent (overflow hidden, ex. demi-volets des tuiles) : invisibles, donc non mesurees */
+    const clips = []; for (let e = el.parentElement; e && e !== document.body; e = e.parentElement) { const o = getComputedStyle(e); if (o.overflow !== 'visible' || o.overflowX !== 'visible') clips.push(e.getBoundingClientRect()); }
+    const clip = q => { let x0 = q.left, y0 = q.top, x1 = q.right, y1 = q.bottom; for (const c of clips) { x0 = Math.max(x0, c.left); y0 = Math.max(y0, c.top); x1 = Math.min(x1, c.right); y1 = Math.min(y1, c.bottom); } return x1 - x0 > 2 && y1 - y0 > 2 ? { x: x0, y: y0, width: x1 - x0, height: y1 - y0, top: y0, bottom: y1, left: x0, right: x1 } : null; };
     [...el.childNodes].filter(n => n.nodeType === 3 && n.nodeValue.trim()).forEach(n => {
       const rg = document.createRange(); rg.selectNodeContents(n);
-      [...rg.getClientRects()].forEach(q => { const top = q.width > 2 && document.elementFromPoint(Math.min(innerWidth - 1, q.x + q.width / 2), Math.min(innerHeight - 1, Math.max(0, q.y + q.height / 2))); if (q.width > 2 && q.bottom > 0 && q.top < innerHeight && !covered(q) && top && (top === el || el.contains(top) || top.contains(el))) rects.push({ x: Math.max(0, q.x), y: Math.max(0, q.y), w: Math.min(q.width, innerWidth - q.x), h: Math.min(q.height, innerHeight - q.y) }); });
+      [...rg.getClientRects()].map(clip).filter(Boolean).forEach(q => { const top = q.width > 2 && document.elementFromPoint(Math.min(innerWidth - 1, q.x + q.width / 2), Math.min(innerHeight - 1, Math.max(0, q.y + q.height / 2))); if (q.width > 2 && q.bottom > 0 && q.top < innerHeight && !covered(q) && top && (top === el || el.contains(top) || top.contains(el))) rects.push({ x: Math.max(0, q.x), y: Math.max(0, q.y), w: Math.min(q.width, innerWidth - q.x), h: Math.min(q.height, innerHeight - q.y) }); });
     });
     if (!rects.length) return;
     out.push({ text: el.textContent.trim().slice(0, 40), color, size: parseFloat(cs.fontSize), weight: +cs.fontWeight, rects });
