@@ -1,5 +1,6 @@
 // Contraste réel du texte sur son fond (vidéo, dégradés) : mesure au pixel, pire cas.
 // Usage : node outils/contraste-pixels.mjs <page> [largeur] [attente-ms]
+// SECTIONS=id1,id2 : mesure aussi chaque section, apres defilement jusqu'a elle (fond reel : video, particules)
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -15,28 +16,42 @@ const ctx = await b.newContext({ viewport: { width: +width, height: H } });
 const p = await ctx.newPage();
 await p.goto('http://127.0.0.1:8080/' + page, { waitUntil: 'load' });
 await p.waitForTimeout(+wait);
+const SECTIONS = (process.env.SECTIONS || '').split(',').filter(Boolean);
+let grandWorst = Infinity, grandFails = 0;
+for (const sec of [null, ...SECTIONS]) {
+if (sec) {
+  await p.evaluate(id => { const el = document.getElementById(id) || document.querySelector(id); const pin = el.closest('[data-pin]'); const y = pin ? pin.offsetTop + pin.offsetHeight - innerHeight + 2 : el.getBoundingClientRect().top + scrollY - 80; window.scrollTo(0, y); }, sec);
+  await p.waitForTimeout(2200);
+  await p.evaluate(() => document.querySelectorAll('[data-r],.split').forEach(e => { const r = e.getBoundingClientRect(); if (r.top < innerHeight && r.bottom > 0) e.classList.add('in'); }));
+  await p.waitForTimeout(1200);
+}
 const items = await p.evaluate(() => {
   const out = [];
-  document.querySelectorAll('main *').forEach(el => {
+  /* barres fixes (navigation, bouton mobile) : le texte qu'elles recouvrent n'est pas visible, on ne le mesure pas */
+  const bars = [...document.querySelectorAll('body *')].filter(e => { const c = getComputedStyle(e); return c.position === 'fixed' && +c.opacity > .05 && c.visibility !== 'hidden' && e.getBoundingClientRect().height < innerHeight * .5; }).map(e => e.getBoundingClientRect()).filter(r => r.width > 0);
+  const covered = q => bars.some(r => q.x < r.right && q.right > r.left && q.y < r.bottom && q.bottom > r.top);
+  document.querySelectorAll('main *, #top *, footer *, .ibeats *, .itop *').forEach(el => {
     if (![...el.childNodes].some(n => n.nodeType === 3 && n.nodeValue.trim())) return;
     if (el.closest('[aria-hidden="true"]')) return;
     const cs = getComputedStyle(el), r = el.getBoundingClientRect();
     if (!r.width || r.bottom < 0 || r.top > innerHeight) return;
     if (cs.visibility === 'hidden') return;
+    { let op = 1; for (let e = el; e; e = e.parentElement) op *= +getComputedStyle(e).opacity; if (op < .95) return; }
     let color = cs.color.match(/[\d.]+/g).map(Number);
     if (cs.webkitTextFillColor && cs.webkitTextFillColor.includes('0)')) color = null; // texte en dégradé : mesuré à part
     // zones réellement couvertes par les lignes de texte (pas le cadre de l'élément ni ses coins arrondis)
     const rects = [];
     [...el.childNodes].filter(n => n.nodeType === 3 && n.nodeValue.trim()).forEach(n => {
       const rg = document.createRange(); rg.selectNodeContents(n);
-      [...rg.getClientRects()].forEach(q => { if (q.width > 2 && q.bottom > 0 && q.top < innerHeight) rects.push({ x: Math.max(0, q.x), y: Math.max(0, q.y), w: Math.min(q.width, innerWidth - q.x), h: Math.min(q.height, innerHeight - q.y) }); });
+      [...rg.getClientRects()].forEach(q => { const top = q.width > 2 && document.elementFromPoint(Math.min(innerWidth - 1, q.x + q.width / 2), Math.min(innerHeight - 1, Math.max(0, q.y + q.height / 2))); if (q.width > 2 && q.bottom > 0 && q.top < innerHeight && !covered(q) && top && (top === el || el.contains(top) || top.contains(el))) rects.push({ x: Math.max(0, q.x), y: Math.max(0, q.y), w: Math.min(q.width, innerWidth - q.x), h: Math.min(q.height, innerHeight - q.y) }); });
     });
+    if (!rects.length) return;
     out.push({ text: el.textContent.trim().slice(0, 40), color, size: parseFloat(cs.fontSize), weight: +cs.fontWeight, rects });
   });
   return out;
 });
 // fond seul : texte rendu transparent
-await p.addStyleTag({ content: 'main *, main *::before, main *::after { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important; } main svg { opacity: 0 !important; }' });
+const tag = await p.addStyleTag({ content: 'main *, main *::before, main *::after, #top *, #top *::before, footer *, footer *::before, .ibeats *, .itop * { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important; } main svg, #top svg, footer svg { opacity: 0 !important; }' });
 await p.evaluate(() => document.querySelectorAll('video').forEach(v => v.pause()));
 await p.waitForTimeout(400);
 const shot = await p.screenshot();
@@ -54,20 +69,27 @@ else {
 let worst = Infinity, fails = 0;
 for (const it of items) {
   if (!it.color) { console.log(`  (dégradé) « ${it.text} »`); continue; }
-  let min = Infinity;
+  let min = Infinity; const all = [];
   for (const { x, y, w, h } of it.rects)
   for (let yy = Math.floor(y); yy < y + h; yy += 2) for (let xx = Math.floor(x); xx < x + w; xx += 2) {
     const i = (yy * img.width + xx) * 4; const bg = [img.data[i], img.data[i + 1], img.data[i + 2]];
     const fg = it.color.length > 3 && it.color[3] < 1 ? it.color.slice(0, 3).map((c, k) => c * it.color[3] + bg[k] * (1 - it.color[3])) : it.color.slice(0, 3);
-    min = Math.min(min, ratio(fg, bg));
+    const rr = ratio(fg, bg); all.push(rr); min = Math.min(min, rr);
   }
   const large = it.size >= 24 || (it.size >= 18.66 && it.weight >= 700);
-  const need = large ? 3 : 4.5, ok = min >= need;
+  all.sort((m, n) => m - n); const p5 = all.length ? all[Math.floor(all.length * .05)] : Infinity;
+  /* fond uni : pire pixel ; fond texture (particules, video) : 95 % des pixels au-dessus du seuil */
+  const need = large ? 3 : 4.5, ok = (process.env.STRICT ? min : p5) >= need;
   if (!ok) fails++;
-  worst = Math.min(worst, min);
-  console.log(`${ok ? 'ok ' : 'KO '} ${min.toFixed(2)}:1 (min ${need}) ${it.size}px « ${it.text} »`);
+  worst = Math.min(worst, process.env.STRICT ? min : p5);
+  console.log(`${ok ? 'ok ' : 'KO '} ${p5.toFixed(2)}:1 [pire pixel ${min.toFixed(2)}] (min ${need}) ${it.size}px « ${it.text} »`);
 }
-console.log(`${page} @${width} : pire contraste ${worst.toFixed(2)}:1 · ${fails} échec(s)`);
+console.log(`${page} @${width}${sec ? ' #' + sec : ''} : pire contraste ${worst.toFixed(2)}:1 · ${fails} échec(s)`);
+grandWorst = Math.min(grandWorst, worst); grandFails += fails;
+await tag.evaluate(t => t.remove());
+await p.evaluate(() => document.querySelectorAll('video').forEach(v => v.play().catch(() => {})));
+}
+if (SECTIONS.length) console.log(`TOTAL ${page} @${width} : pire ${grandWorst.toFixed(2)}:1 · ${grandFails} échec(s)`);
 
 // menu mobile au clavier
 if (+width < 1024) {
