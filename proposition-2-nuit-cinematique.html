@@ -1170,7 +1170,7 @@ if (RM || !intro || !window.StormFX) {
     const sharp = Math.max(0, Math.min(0.45, (cam[0] - 1) * 0.8));
     /* image fixe et video suivent toujours la camera : si le WebGL lache, le relais est invisible */
     placeEl(iv, f); placeEl(poster, f);
-    if (fx.ok && fx.draw(f, { t: now / 1000, amp, lamp, sharp }) && !ivid.classList.contains('fx')) ivid.classList.add('fx');
+    if (fx.ok && p < .81 && fx.draw(f, { t: now / 1000, amp, lamp, sharp }) && !ivid.classList.contains('fx')) ivid.classList.add('fx');
 
     const ranges = [[-1, .17], [.17, .34], [.34, .51], [.51, .7]];
     const since = now / 1000 - (SA.t0 || (SA.t0 = now / 1000));
@@ -1721,7 +1721,7 @@ attribute float aLogoAlpha; attribute float aSeed; attribute float aSize; attrib
 uniform float uTime; uniform float uStage; uniform float uIntro; uniform float uWave;
 uniform float uWaveSpeed; uniform float uWaveFreq; uniform float uPixelRatio; uniform float uSize;
 uniform float uDim; uniform vec3 uMouse; uniform float uMouseStrength; uniform float uMouseRadius;
-uniform float uMousePush; uniform float uWakeMode; uniform float uStretch; uniform vec3 uOrigin; uniform vec3 uLogoOrigin; uniform vec3 uIntroFrom;
+uniform float uMousePush; uniform float uWakeMode; uniform float uStretch; uniform float uReveal; uniform vec3 uOrigin; uniform vec3 uLogoOrigin; uniform vec3 uIntroFrom;
 varying float vAlpha; varying float vGlow; varying float vCol; varying float vLogo;
 ${SNOISE}
 float stageT(float k){
@@ -1783,6 +1783,11 @@ void main(){
       foam = (1.0 - s) * 0.75;
     }
     wake = vec3(uOrigin.x + X, uOrigin.y + wy, uOrigin.z + wz);
+    /* le sillage sort de la poupe au rythme du defilement (uReveal) : rien au-dela du front, front un peu plus lumineux */
+    float front = uReveal * 1.1;
+    float rv = aSeed < 0.86 ? 1.0 - smoothstep(front - 0.1, front, u) : smoothstep(0.0, 0.06, uReveal);
+    foam += smoothstep(front - 0.16, front - 0.05, u) * rv * 0.45 * (1.0 - smoothstep(0.9, 1.0, uReveal));
+    wakeA *= rv;
   }
 
   // 2. nuage turbulent
@@ -1811,8 +1816,7 @@ void main(){
 
   // explosion d'entree depuis le point d'origine
   float introT = smoothstep(0.0, 1.0, clamp(uIntro * 1.5 - aSeed * 0.5, 0.0, 1.0));
-  p = mix(uIntroFrom + aCloud * 0.02, p, introT);
-  if (uWakeMode > 0.5) p.y += sin(introT * 3.14159) * (0.12 + 0.45 * aSeed) * (1.0 - t1);
+  if (uWakeMode < 0.5) p = mix(uIntroFrom + aCloud * 0.02, p, introT);
 
   // ondes concentriques (comme les arcs du logo)
   vec3 wo = mix(uOrigin, vec3(0.0), t1);
@@ -1872,7 +1876,7 @@ const uniforms = {
   uMouse:{value:new THREE.Vector3(99, 99, 0)}, uMouseStrength:{value:0},
   uMouseRadius:{value:CONFIG.mouseRadius}, uMousePush:{value:CONFIG.mousePush},
   uOrigin:{value:ORIGIN.clone()}, uLogoOrigin:{value:new THREE.Vector3(...CONFIG.logoOrigin)},
-  uIntroFrom:{value:ORIGIN.clone()}, uWakeMode:{value:OPTS.wakeMode || 0}, uStretch:{value:0},
+  uIntroFrom:{value:ORIGIN.clone()}, uWakeMode:{value:OPTS.wakeMode || 0}, uStretch:{value:0}, uReveal:{value:1},
   uColA:{value:hexToVec3(CONFIG.colA)}, uColB:{value:hexToVec3(CONFIG.colB)},
   uColC:{value:hexToVec3(CONFIG.colC)}, uLogoWhite:{value:hexToVec3(CONFIG.logoWhite)},
 };
@@ -1965,7 +1969,7 @@ try { renderer.compile(scene, camera); composer.render(0); } catch (_) {}
 /* ---------- choregraphie : une cle par section (data-k) ---------- */
 /* data-k = "stage x y rotY rotX scale dim" ; la cle est atteinte quand la section est centree a l'ecran */
 const KEYS = [...document.querySelectorAll('[data-k]')];
-let stops = [];
+let stops = [], rv0 = -1, rv1 = 0;
 function buildStops(){
   const max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
   const arr = KEYS.map(el => {
@@ -1981,11 +1985,16 @@ function buildStops(){
      qu'au moment ou le mot s'ecrit, une fois le formulaire sorti de l'ecran. */
   document.querySelectorAll('[data-kin]').forEach(el => {
     const r = el.getBoundingClientRect();
-    arr.push({ pos: clamp(r.top + scrollY - innerHeight, 0, max), v: el.dataset.kin.trim().split(/\s+/).map(Number) });
+    arr.push({ pos: clamp(r.top + scrollY - innerHeight * 1.3, 0, max), v: el.dataset.kin.trim().split(/\s+/).map(Number) });
   });
+  /* fin de page : le logo est forme un peu avant le dernier pixel */
   arr.sort((a, b) => a.pos - b.pos);
+  const lastK = arr[arr.length - 1]; if (arr.length > 1 && lastK.pos >= max - 1) { lastK.pos = Math.max(arr[arr.length - 2].pos + 1, max - innerHeight * 0.2); }
   for (let i = 1; i < arr.length; i++) if (arr[i].pos <= arr[i - 1].pos) arr[i].pos = arr[i - 1].pos + 1;
   stops = arr;
+  const intro = document.getElementById('intro');
+  rv0 = intro ? intro.offsetTop + (intro.offsetHeight - innerHeight) * 0.8 : -1;
+  rv1 = (arr.length ? arr[0].pos : 0) + innerHeight * 0.6;
 }
 function sampleKeys(y){
   if (!stops.length) return [0, 0.4, -0.2, 0, 0, 1, 1];
@@ -2187,6 +2196,7 @@ function frame(){
   }
 
   if (pboat) boatDeparture(dt);
+  uniforms.uReveal.value = RM || rv0 < 0 ? 1 : 0.04 + 0.96 * clamp((curY - rv0) / Math.max(1, rv1 - rv0), 0, 1);
   uniforms.uTime.value = time;
   dustUniforms.uTime.value = time;
   finalPass.uniforms.uTime.value = time;
