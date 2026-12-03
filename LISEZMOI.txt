@@ -1,0 +1,40 @@
+Sillage-Analytix · trois propositions de site
+
+Ouvrir les pages dans Chrome, avec une connexion internet (polices, Three.js et Lenis viennent des CDN).
+Le dossier assets doit rester à côté des fichiers HTML : il contient les vidéos de la tempête.
+
+proposition-1-particules.html
+  Scène de particules seule : sillage, nuage, histogramme, logo.
+  Le logo ne se forme qu'en bas de page, au moment où SILLAGE s'écrit, une fois le formulaire passé.
+
+proposition-2-nuit-cinematique.html
+  Intro vidéo de la tempête, étalonnée aux couleurs Sillage (indigo et lavande).
+  Caméra : un seul mouvement doux, on s'approche du bateau (le point de départ), puis on prend du recul.
+  Une lanterne s'allume sur le bateau, des ondes réalistes partent de la coque,
+  puis le faisceau s'élargit en flash de lumière. Le flash se retire en anneau depuis le bateau
+  et découvre directement le site : menu, titre et boutons apparaissent sur place, sans défilement en plus.
+  Le bateau reste en arrière plan, à gauche du titre, sur une eau vue légèrement de haut :
+  gerbe d'écume sous la poupe, traîne turbulente, bras en V et vagues transversales d'un vrai sillage.
+  Le bateau tangue sur la houle ; quand on descend, il part vers l'horizon en tirant son sillage,
+  qui se transforme aussitôt en nuage. Le nuage s'ordonne ensuite en mer de données (des lignes de houle),
+  dont sortent les barres de l'histogramme. L'histogramme reste derrière le formulaire
+  et ne devient logo qu'en bas de page, au moment où SILLAGE s'écrit.
+
+proposition-3-eclaircie.html
+  Nouveau registre : la tempête dorée en bandes cinéma, grands textes à gauche comme la proposition 2,
+  même caméra et mêmes ondes que la proposition 2, en lumière dorée,
+  puis le faisceau s'élargit jusqu'à remplir l'écran. Le site commence dans cette lumière :
+  papier chaud, encre indigo Sillage, accents dorés, Instrument Serif, chapitres numérotés.
+
+assets
+  storm-indigo-960/1600/2400/2888.mp4 et storm-indigo-poster.jpg : version Sillage (proposition 2)
+  storm-or-960/1600/2400.mp4 et storm-or-poster.jpg : version dorée (proposition 3)
+  boat-indigo.png : le bateau de la vidéo, détouré, à l'origine du sillage de particules (proposition 2)
+  La page choisit la taille de vidéo selon l'écran.
+
+Vidéo source : sea-storm, GetLayers (getlayers.ai).
+Formulaire : remplacer A_REMPLACER_PAR_VOTRE_CLE_WEB3FORMS par la clé Web3Forms avant la mise en ligne.
+
+Ondes et lanterne (propositions 2 et 3) : elles sont calculées en WebGL sur la vidéo et demandent que la page
+soit servie par un site (ou l'aperçu). En double-cliquant le fichier en local, le navigateur bloque cette lecture :
+la vidéo s'affiche alors seule, avec les mêmes mouvements de caméra.
