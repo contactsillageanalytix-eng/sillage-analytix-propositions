@@ -9,7 +9,7 @@
 <meta property="og:title" content="Sillage-Analytix · L'IA au service des entreprises">
 <meta property="og:description" content="Vous tenez la barre. On s'occupe du reste. Point gratuit d'une heure, formation Qualiopi, solutions sur mesure.">
 <meta property="og:image" content="https://sillage-analytix.fr/og-image.png">
-<link rel="icon" type="image/svg+xml" href="assets/logo/sillage-analytix-logo.svg">
+<link rel="icon" type="image/svg+xml" href="assets/logo/sillage-analytix-icone.svg">
 <link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" type="image/avif" imagesrcset="assets/storm-indigo-poster-960.avif 960w, assets/storm-indigo-poster-1600.avif 1600w" imagesizes="100vw" fetchpriority="high">
 <script>
@@ -106,7 +106,10 @@ h2{font-size:clamp(32px,1.5rem + 2.6vw,56px);line-height:1.06;max-width:18ch;tex
 .nav.solid{border-color:var(--line);background:rgba(18,16,45,.78)}
 .nav .wrap{display:flex;align-items:center;gap:20px;height:72px}
 .brand{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-family:var(--font);font-weight:560;font-size:16px;letter-spacing:-.01em}
-.brand svg,.brand img{width:32px;height:32px;flex:none}
+.brand{--wm-acc:#A78BFA;--wm-sub:#C7D2FE}
+.brand .wm{display:block;height:38px;width:auto;flex:none;overflow:visible}
+.itop .brand .wm{height:34px}
+footer .brand .wm{height:40px}
 .links{display:flex;gap:4px;margin-left:auto}
 .links a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:15px;color:var(--soft);padding:0 13px;border-radius:999px}
 .links a:hover{color:var(--ink);background:var(--il)}
@@ -424,6 +427,7 @@ input[aria-invalid=true]{box-shadow:0 0 0 2px var(--orange) inset}
 /* footer : signature du logo en particules au-dessus des tuiles */
 footer{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:70px 0 40px}
 .flogo{display:none;width:132px;height:132px;margin:0 auto 56px;filter:drop-shadow(0 20px 50px rgba(124,58,237,.55))}
+@media(max-width:760px){.brand .wm{height:32px}.itop .brand .wm{height:30px}}
 body.no-webgl .flogo{display:block}
 .ftiles{display:flex;justify-content:center;margin-bottom:60px}
 .ftiles .tiles{--tw:clamp(36px,10vw,120px);gap:clamp(4px,.8vw,10px)}
@@ -433,7 +437,7 @@ body.no-webgl .flogo{display:block}
 
 /* barre mobile et menu */
 .mbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:90;transform:translateY(140%);transition:transform .4s var(--ease)}
-.mbar.on{transform:none}
+.mbar.on,.mbar:focus-within{transform:none}
 .mbar .btn{width:100%;min-height:54px;box-shadow:0 20px 40px -14px rgba(0,0,0,.8)}
 .mm{position:fixed;inset:0;z-index:120;background:rgba(18,16,45,.97);display:flex;flex-direction:column;justify-content:center;padding:30px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s var(--ease),visibility 0s .3s}
 .mm.open{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .3s var(--ease)}
@@ -583,19 +587,7 @@ h1 em,h2 em,h3 em,.def li em,.mm em,.beat em{font-style:italic;font-weight:inher
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <linearGradient id="lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#A98BF2"/></linearGradient>
-    <symbol id="logo" viewBox="0 0 100 100">
-      <rect width="100" height="100" rx="24" fill="url(#lg)"/>
-      <path d="M24 50 L94 20 L94 80Z" fill="#fff" opacity=".15"/>
-      <circle cx="24" cy="50" r="5" fill="#EDE9FE" opacity=".75"/>
-      <g fill="none" stroke="#fff" stroke-linecap="round">
-        <path d="M34.7 41A14 14 0 0 1 34.7 59" stroke-width="2" opacity=".4"/>
-        <path d="M42.4 34.6A24 24 0 0 1 42.4 65.4" stroke-width="3" opacity=".55"/>
-        <path d="M50 28.1A34 34 0 0 1 50 71.9" stroke-width="4" opacity=".7"/>
-        <path d="M57.7 21.7A44 44 0 0 1 57.7 78.3" stroke-width="5.5" opacity=".85"/>
-        <path d="M65.4 15.3A54 54 0 0 1 65.4 84.7" stroke-width="7"/>
-      </g>
-    </symbol>
+    <symbol id="wordmark" viewBox="0 0 433 131"><g><path d="M31.8 79.9C48.3 79.9 59 71.3 59 58.2C59 47.8 52.3 41.5 37.7 38.1L29.8 36.2C19.8 33.8 15.9 30.8 15.9 25.5C15.9 18.9 22.1 14.3 30.9 14.3C40.1 14.3 46 19.4 46.6 27.8H57.1C56.6 13.6 46.7 4.8 31.1 4.8C15.4 4.8 5.1 13.3 5.1 26.1C5.1 36.1 11.6 42.2 26.3 45.7L34.2 47.6C44.3 50 48.2 53.2 48.2 58.8C48.2 65.9 41.7 70.5 31.8 70.5C20.9 70.5 14.6 64.8 14.5 55.2H3.7C3.7 70.6 14.4 79.9 31.8 79.9Z" fill="currentColor"/><path d="M86.2 6H75.3V78.8H86.2Z" fill="var(--wm-acc,#7C3AED)"/><path d="M105.5 78.8H150.7V69.2H116.3V6H105.5Z" fill="currentColor"/><path d="M165.7 78.8H211V69.2H176.5V6H165.7Z" fill="currentColor"/><path d="M220.1 78.8H231.6L246.1 37.7C248.1 31.7 250.2 25.3 253.1 15.9C256 25.3 258 31.7 260 37.7L274 78.8H285.8L259.6 6H246.5Z" fill="var(--wm-acc,#7C3AED)"/><path d="M330.3 79.9C348.2 79.9 361.5 67.3 361.5 49.9V41.6H332.8V50.6H350.8C350.8 62.2 341.9 70 330.4 70C316.6 70 307.5 58.9 307.5 42.4C307.5 25.8 316.6 14.7 330.4 14.7C340.4 14.7 348 20.8 350.1 29.8H361.1C358.8 15 346.1 4.8 330.2 4.8C310.8 4.8 296.6 20 296.6 42.4C296.6 64.5 310.6 79.9 330.3 79.9Z" fill="currentColor"/><path d="M378.5 78.8H427.5V69.2H389.4V46.4H424.6V37H389.4V15.5H427.5V6H378.5Z" fill="currentColor"/></g><g transform="translate(1 95.75) scale(0.42)"><path d="M1 72.8H7.9L15.8 51.2H47.6L55.4 72.8H62.4L35.6 0H27.9ZM17.9 45.2 25.4 24.8C27.2 19.7 29.1 14.3 31.8 6.2C34.4 14.3 36.3 19.7 38.1 24.8L45.5 45.2Z" fill="var(--wm-sub,currentColor)"/><path d="M151.8 72.8H158.4V26.3C158.4 22.6 158.3 16.8 158 9.2C162.7 16.6 166.5 22.7 169 26.3L200.1 72.8H207.6V0H201V49.7C201 52.8 201.2 58.8 201.2 63.6C198.2 58.6 194.9 53.4 192.6 50L159.2 0H151.8Z" fill="var(--wm-sub,currentColor)"/><path d="M297 72.8H303.9L311.8 51.2H343.6L351.4 72.8H358.4L331.6 0H323.9ZM313.9 45.2 321.4 24.8C323.2 19.7 325.1 14.3 327.8 6.2C330.4 14.3 332.3 19.7 334.1 24.8L341.5 45.2Z" fill="var(--wm-sub,currentColor)"/><path d="M447.8 72.8H490.3V66.8H454.4V0H447.8Z" fill="var(--wm-sub,currentColor)"/><path d="M601.8 72.8H608.4V41.3L635.5 0H627.8L612.3 23.8C609.8 27.5 607.5 31.3 605.1 35.1C602.8 31.3 600.5 27.5 598 23.8L582.4 0H574.7L601.8 41.3Z" fill="var(--wm-sub,currentColor)"/><path d="M719.9 6H744.2V72.8H750.8V6H775V0H719.9Z" fill="var(--wm-sub,currentColor)"/><path d="M872.6 0H866V72.8H872.6Z" fill="var(--wm-sub,currentColor)"/><g transform="translate(990.94 36.38) rotate(45)"><path d="M0 -49.47 C4.21 -4.21 4.21 -4.21 49.47 0 C4.21 4.21 4.21 4.21 0 49.47 C-4.21 4.21 -4.21 4.21 -49.47 0 C-4.21 -4.21 -4.21 -4.21 0 -49.47 Z" fill="var(--wm-acc,#7C3AED)"/></g></g></symbol>
     <symbol id="arr" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".16"/><path d="M8 12.5l2.6 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </defs>
@@ -625,7 +617,7 @@ h1 em,h2 em,h3 em,.def li em,.mm em,.beat em{font-style:italic;font-weight:inher
       <canvas id="ifx" aria-hidden="true"></canvas>
     </div>
     <div class="ishade"></div>
-    <div class="itop"><span class="brand" aria-label="Sillage-Analytix"><img src="assets/logo/sillage-analytix-logo.svg" alt="" width="32" height="32">Sillage-Analytix</span><a class="iskip" href="#top" id="iskip"><span class="lg">Passer l'introduction</span><span class="sm">Passer</span> <svg><use href="#arr"/></svg></a></div>
+    <div class="itop"><span class="brand" aria-label="Sillage-Analytix"><svg class="wm" viewBox="0 0 433 131" width="112" height="34" aria-hidden="true" focusable="false"><use href="#wordmark"/></svg><span class="sr">Sillage-Analytix</span></span><a class="iskip" href="#top" id="iskip"><span class="lg">Passer l'introduction</span><span class="sm">Passer</span> <svg><use href="#arr"/></svg></a></div>
     <div class="ibeats wrap">
       <p class="beat"><span>Vous tenez la barre.</span><em>On s'occupe du reste.</em></p>
       <p class="beat"><span>Un point de départ,</span></p>
@@ -644,7 +636,7 @@ h1 em,h2 em,h3 em,.def li em,.mm em,.beat em{font-style:italic;font-weight:inher
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Sillage-Analytix, accueil"><img src="assets/logo/sillage-analytix-logo.svg" alt="" width="32" height="32">Sillage-Analytix</a>
+    <a class="brand" href="#top" aria-label="Sillage-Analytix, accueil"><svg class="wm" viewBox="0 0 433 131" width="126" height="38" aria-hidden="true" focusable="false"><use href="#wordmark"/></svg><span class="sr">Sillage-Analytix</span></a>
     <nav class="links" aria-label="Navigation principale"><a href="#approche">Notre approche</a><a href="#solutions">Solutions</a><a href="#formation">Formation</a><a href="#exemple">Analytix</a><a href="#questions">Questions</a></nav>
     <a class="lang" href="#" lang="en" title="English">EN</a>
     <a class="btn btn-p btn-sm" href="#contact">Réserver un point gratuit</a>
@@ -862,10 +854,10 @@ h1 em,h2 em,h3 em,.def li em,.mm em,.beat em{font-style:italic;font-weight:inher
 </main>
 
 <footer data-k="4 0.2 1.1 0 0 0.75 1">
-  <img class="flogo" src="assets/logo/sillage-analytix-logo.svg" alt="" width="132" height="132" loading="lazy" aria-hidden="true">
+  <img class="flogo" src="assets/logo/sillage-analytix-icone.svg" alt="" width="132" height="132" loading="lazy" aria-hidden="true">
   <div class="ftiles" data-kin="3 0 -0.5 0.2 0.2 1.15 0.5"><div class="tiles" id="footTiles" data-word="SILLAGE" aria-hidden="true"></div></div>
   <div class="wrap fbar">
-    <a class="brand" href="#top"><img src="assets/logo/sillage-analytix-logo.svg" alt="" width="32" height="32">Sillage-Analytix</a>
+    <a class="brand" href="#top"><svg class="wm" viewBox="0 0 433 131" width="132" height="40" aria-hidden="true" focusable="false"><use href="#wordmark"/></svg><span class="sr">Sillage-Analytix</span></a>
     <span>© 2026 Sillage-Analytix · Lyon, Auvergne-Rhône-Alpes</span>
     <nav aria-label="Liens légaux"><a href="/mentions-legales">Mentions légales</a><a href="/confidentialite">Confidentialité</a><a href="/cookies">Cookies</a><a href="/conditions">Conditions d'utilisation</a></nav>
   </div>
@@ -879,8 +871,8 @@ h1 em,h2 em,h3 em,.def li em,.mm em,.beat em{font-style:italic;font-weight:inher
    - une camera (centre et cadrage dans l'image source) pour des zooms precis,
    - des ondes realistes qui partent de la coque, projetees en perspective sur l'eau :
      elles deforment le reflet de la lumiere et leurs cretes l'accrochent,
-     de plus en plus larges en s'eloignant, comme les arcs du logo,
-   - une lanterne sur le bateau (le point d'origine du logo) et son reflet scintillant.
+     de plus en plus larges en s'eloignant,
+   - une lanterne sur le bateau et son reflet scintillant.
    Si WebGL ou la lecture de la video dans WebGL echouent (fichier ouvert en local), la video
    reste affichee seule et suit la meme camera. */
 window.StormFX = (function () {
@@ -1570,7 +1562,7 @@ const CONFIG = {
   bgEdge:'#12102D', bgCenter:'#1E1B4B',
   colA:'#4F46E5', colB:'#7C3AED', colC:'#A98BF2', logoWhite:'#F5F3FF',
   count:26000, countMobile:10000, pointSize:3.2,
-  wakeOrigin:[-4.3,0,0], logoOrigin:[-1.7,0,0],
+  wakeOrigin:[-4.3,0,0], logoOrigin:[-0.25,-0.1,0], logoScale:0.057,
   wakeSpeed:0.045, waveAmt:1.0, waveSpeed:0.32, waveFreq:0.42,
   chartCols:12, chartRows:5,
   bloomStrength:0.95, bloomRadius:0.55, bloomThreshold:0.0,
@@ -1635,6 +1627,52 @@ scene.add(formGroup);
 function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
 const rnd = mulberry32(20261202);
 
+/* Cible "logo" : l'icone officielle (repere SVG 120 x 120 de la maquette "Logo retenu").
+   L'etincelle a quatre branches est tournee de 45 degres, le A est pose devant avec
+   un liseré vide autour (le contour de 13.64 x 0.66 de la maquette).
+   Tirage par rejet dans les deux formes, avec son propre generateur pour ne pas
+   deplacer les autres etapes. 40 % des points dessinent le A, 52 % l'etincelle,
+   8 % le carre arrondi de l'icone, tres pale. */
+function makeLogoSampler(O, S){
+  const rl = mulberry32(120);
+  const bez = (p0, p1, p2, p3, out) => { for (let j = 1; j <= 24; j++) { const t = j / 24, u = 1 - t;
+    out.push([u*u*u*p0[0] + 3*u*u*t*p1[0] + 3*u*t*t*p2[0] + t*t*t*p3[0], u*u*u*p0[1] + 3*u*u*t*p1[1] + 3*u*t*t*p2[1] + t*t*t*p3[1]]); } };
+  const star = [[0, -50]];
+  [[[6,-6],[50,0]], [[6,6],[0,50]], [[-6,6],[-50,0]], [[-6,-6],[0,-50]]].forEach(([c, e]) => bez(star[star.length - 1], c, c, e, star));
+  const c45 = Math.SQRT1_2, sparkle = star.map(([x, y]) => [60 + (x - y) * c45, 60 + (x + y) * c45]);
+  const lam = [[0.8,72.8],[12.3,72.8],[26.8,31.7]];
+  bez([26.8,31.7],[28.8,25.7],[30.9,19.3],[33.8,9.9], lam); bez([33.8,9.9],[36.7,19.3],[38.7,25.7],[40.7,31.7], lam);
+  lam.push([54.7,72.8],[66.5,72.8],[40.3,0],[27.2,0]);
+  const A = lam.map(([x, y]) => [37.79 + x * 0.66, 38 + y * 0.66]);
+  const inside = (P, x, y) => { let c = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) {
+    const [xi, yi] = P[i], [xj, yj] = P[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
+  const dist = (P, x, y) => { let m = 1e9; for (let i = 0, j = P.length - 1; i < P.length; j = i++) {
+    const [ax, ay] = P[j], [bx, by] = P[i], dx = bx - ax, dy = by - ay;
+    const t = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy)));
+    m = Math.min(m, Math.hypot(x - ax - t * dx, y - ay - t * dy)); } return m; };
+  const GAP = 13.64 * 0.66 / 2;
+  const put = (logo, logoA, i, x, y, z, a) => { const i3 = i * 3;
+    logo[i3] = O[0] + (x - 60) * S; logo[i3 + 1] = O[1] - (y - 60) * S; logo[i3 + 2] = O[2] + z; logoA[i] = a; };
+  return (logo, logoA, i) => {
+    const q = rl();
+    if (q < 0.40) { // le A, plein et lumineux (alpha 1 = reconnu comme A par le shader)
+      let x, y; do { x = 38 + rl() * 44; y = 38 + rl() * 48.1; } while (!inside(A, x, y));
+      put(logo, logoA, i, x, y, 0.12 + (rl() - 0.5) * 0.05, 1.0);
+    } else if (q < 0.92) { // l'etincelle, derriere, sans toucher le liseré du A
+      let x, y; do { x = 24.6 + rl() * 70.8; y = 24.6 + rl() * 70.8; }
+      while (!inside(sparkle, x, y) || inside(A, x, y) || dist(A, x, y) < GAP);
+      put(logo, logoA, i, x, y, -0.1 + (rl() - 0.5) * 0.08, 0.6 + rl() * 0.25);
+    } else { // contour du carre arrondi (rayon 27.6), a peine visible
+      const R = 27.6, L = 120 - 2 * R, seg = L + Math.PI * R / 2, d = rl() * 4 * seg, k = Math.floor(d / seg), r = d - k * seg;
+      let x, y;
+      if (r < L) { x = [R + r, 120, 120 - R - r, 0][k]; y = [0, R + r, 120, 120 - R - r][k]; }
+      else { const a = [-Math.PI / 2, 0, Math.PI / 2, Math.PI][k] + (r - L) / R;
+        x = [120 - R, 120 - R, R, R][k] + Math.cos(a) * R; y = [R, 120 - R, 120 - R, R][k] + Math.sin(a) * R; }
+      put(logo, logoA, i, x + (rl() - 0.5) * 0.8, y + (rl() - 0.5) * 0.8, -0.2, 0.3);
+    }
+  };
+}
+
 function buildTargets(N){
   const pos=new Float32Array(N*3), wake=new Float32Array(N*3), cloud=new Float32Array(N*3),
         chart=new Float32Array(N*3), logo=new Float32Array(N*3),
@@ -1645,10 +1683,7 @@ function buildTargets(N){
     const h=0.35+2.1*(0.25+0.75*c/(C-1))*(0.75+0.25*Math.sin(c*1.7+r*2.3));
     total+=h; bars.push({x:(c-(C-1)/2)*0.34, z:(r-(R-1)/2)*0.42, h, cum:total});
   }
-  const alphas=[0.4,0.55,0.7,0.85,1.0];
-  const arcs=[0,1,2,3,4].map(k=>({r:0.75+k*0.55, th:0.035+k*0.03, a:alphas[k]}));
-  let arcTot=0; arcs.forEach(a=>{arcTot+=a.r*(a.th+0.05); a.cum=arcTot;});
-  const SPAN=0.9, O=CONFIG.logoOrigin;
+  const logoPoint = makeLogoSampler(CONFIG.logoOrigin, CONFIG.logoScale);
   for(let i=0;i<N;i++){
     const i3=i*3;
     // 1. sillage : (u le long du sillage, angle, rayon relatif)
@@ -1664,25 +1699,8 @@ function buildTargets(N){
       const r=Math.floor(rnd()*R);
       chart[i3]=(rnd()-0.5)*C*0.34; chart[i3+1]=0; chart[i3+2]=(r-(R-1)/2)*0.42+0.14;
     }
-    // 4. logo : point d'origine 6 %, cone 14 %, arcs 80 %
-    const q=rnd();
-    if(q<0.06){
-      const a=rnd()*Math.PI*2, rr=Math.sqrt(rnd())*0.12;
-      logo[i3]=O[0]+Math.cos(a)*rr; logo[i3+1]=O[1]+Math.sin(a)*rr; logo[i3+2]=0; logoA[i]=0.7;
-    } else if(q<0.20){
-      const a=(rnd()*2-1)*SPAN, rr=Math.sqrt(rnd())*3.1;
-      logo[i3]=O[0]+Math.cos(a)*rr; logo[i3+1]=O[1]+Math.sin(a)*rr; logo[i3+2]=(rnd()-0.5)*0.05; logoA[i]=0.16;
-    } else {
-      const t=rnd()*arcTot; const k=arcs.find(a=>a.cum>=t)||arcs[4];
-      if(rnd()<0.05){ // extremites arrondies
-        const a=(rnd()<0.5?-1:1)*SPAN, ca=rnd()*Math.PI*2, cr=Math.sqrt(rnd())*k.th;
-        logo[i3]=O[0]+Math.cos(a)*k.r+Math.cos(ca)*cr; logo[i3+1]=O[1]+Math.sin(a)*k.r+Math.sin(ca)*cr;
-      } else {
-        const a=(rnd()*2-1)*SPAN, rr=k.r+(rnd()-0.5)*k.th*2;
-        logo[i3]=O[0]+Math.cos(a)*rr; logo[i3+1]=O[1]+Math.sin(a)*rr;
-      }
-      logo[i3+2]=(rnd()-0.5)*0.06; logoA[i]=k.a;
-    }
+    // 4. logo : l'icone officielle, l'etincelle derriere et le A devant (voir logoPoint)
+    logoPoint(logo, logoA, i);
     seed[i]=rnd(); size[i]=0.6+rnd()*1.0;
   }
   return {pos,wake,cloud,chart,logo,logoA,seed,size};
@@ -1818,7 +1836,7 @@ void main(){
   float introT = smoothstep(0.0, 1.0, clamp(uIntro * 1.5 - aSeed * 0.5, 0.0, 1.0));
   if (uWakeMode < 0.5) p = mix(uIntroFrom + aCloud * 0.02, p, introT);
 
-  // ondes concentriques (comme les arcs du logo)
+  // ondes concentriques
   vec3 wo = mix(uOrigin, vec3(0.0), t1);
   wo = mix(wo, uLogoOrigin, t3);
   vec3 dv = p - wo; float d = length(dv);
@@ -1849,7 +1867,8 @@ void main(){
   vCol = mix(aSeed, aChart.y / 2.45, t2 * (1.0 - t3));
   vCol = mix(vCol, 0.25 + 0.75 * smoothstep(-0.35, 0.4, sw), tN * (1.0 - t2));
   vGlow += tN * (1.0 - t2) * smoothstep(0.22, 0.45, sw) * 0.35;
-  vLogo = t3;
+  vCol = mix(vCol, 1.0, t3);
+  vLogo = t3 * step(0.95, aLogoAlpha);
 }
 `;
 
@@ -1861,7 +1880,7 @@ void main(){
   float soft = smoothstep(0.5, 0.0, l);
   vec3 col = mix(uColA, uColB, smoothstep(0.0, 0.6, vCol));
   col = mix(col, uColC, smoothstep(0.55, 1.0, vCol));
-  col = mix(col, uLogoWhite, vLogo * 0.75);
+  col = mix(col, uLogoWhite, vLogo * 0.92);
   col = mix(col, vec3(1.0), clamp(vGlow, 0.0, 1.0) * 0.7);
   gl_FragColor = vec4(col, soft * vAlpha);
 }

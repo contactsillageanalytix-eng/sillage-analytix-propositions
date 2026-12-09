@@ -22,6 +22,9 @@ CSS_ECLAIRCIE = r'''
 }
 body{background:radial-gradient(80% 60% at 50% 40%,#fff,var(--violet-clair)) fixed,var(--bg)}
 h1 em,h2 em,h3 em,.def li em,.mm em{color:var(--violet)}
+/* logo officiel en version Nuit sur fond clair ; la barre de l'intro, posee sur la video, garde la version inversee */
+.brand{--wm-acc:var(--violet);--wm-sub:currentColor}
+.itop .brand{--wm-acc:#A78BFA;--wm-sub:#C7D2FE}
 h2,.sub,.hero h1,.slogan,.lead,.def .word,.def li{text-shadow:var(--halo)}
 .split{filter:drop-shadow(0 0 16px rgba(255,255,255,.85))}
 .slogan{color:var(--indigo)}
