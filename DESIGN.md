@@ -236,3 +236,5 @@ L'étalonnage « éclaircie » est une table de couleurs construite uniquement a
 3. **Mots mis en valeur** : passage de l'italique serif à la couleur d'accent, sans italique.
 
 Le garde-fou contenu signalera ces trois points comme des écarts. Sans accord de votre part, je les conserve tels quels.
+
+**Validé par écrit le 10/12/2026, pour P4 « Cap » seulement :** retrait de l'intro, donc du lien « Passer l'introduction » et de la barre d'intro (libellés « Introduction animée » et « Sillage-Analytix »), et menu du site fixé en haut dès l'arrivée. L'instantané de référence de P4 en tient compte. P2 et P3 gardent leur intro ; les points 2 et 3 restent en attente.

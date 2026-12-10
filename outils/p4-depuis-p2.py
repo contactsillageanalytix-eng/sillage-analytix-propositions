@@ -122,16 +122,24 @@ html.sky-scrub .sky-turn{animation:skyTurn 1s linear both paused;animation-delay
 html.sky-scrub .sky-trails{animation:skyTrails 1s linear both paused;animation-delay:calc(var(--p,0) * -1s)}
 html.sky-scrub .sky-pole{animation:poleBurst 1s linear both paused;animation-delay:calc(var(--p,0) * -1s)}
 html.sky-scrub .sky-boat{animation:boatSail 1s linear both paused;animation-delay:calc(var(--p,0) * -1s)}
+/* menu du site fixe des l'arrivee : transparent sur le ciel, voile des qu'on defile.
+   Il garde sa place dans le code (apres le heros), seul son affichage change. */
+.nav{position:fixed;left:0;right:0;top:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.nav.solid{background:none}
+.nav::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(18,16,45,.78);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);opacity:0;transition:opacity .35s var(--ease)}
+.nav.solid::before{opacity:1}
+.hero{min-height:calc(100vh - 34px);min-height:calc(100svh - 34px);padding-top:calc(72px + clamp(12px,2vw,28px))}
 
 @media(max-width:760px){
-  :root{--px:82%;--py:62px;--sea:64px}
-  .hero{padding-top:112px;padding-bottom:124px}
+  :root{--px:82%;--py:106px;--sea:64px}
+  .hero{padding-top:146px;padding-bottom:124px}
   .sky-boat{left:7%}
 }
 /* mouvement reduit : ciel immobile, seul le fondu vers la suite du site reste */
 @media(prefers-reduced-motion:reduce){
   .sky-turn,.sky-trails,.sky-pole,.sky-boat{animation:none!important}
   .sky-stars,.spk,.sky-glint,.sky-line,.sky-bob,.sky-star,.sky-star svg,.sky-halo{animation:none}
+  .nav::before{transition:none}
 }
 '''
 
