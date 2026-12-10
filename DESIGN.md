@@ -205,6 +205,8 @@ Les courbes :
 
 ## 6. Les directions proposées (section d'accueil)
 
+> Historique : ces maquettes d'accueil (dossier `maquettes/`) ont servi à choisir une direction. Les pages complètes en cours sont `proposition-2-nuit-cinematique.html` (P2 Nuit), `proposition-3-eclaircie.html` (P3 Éclaircie) et `proposition-4-cap.html` (P4 Cap). « P4 · Onde » ci-dessous n'a pas été poursuivie ; son numéro est repris par P4 Cap, qui garde l'idée d'un accueil sans intro (ciel de nuit en CSS lié au défilement, puis le nuage de points de P2).
+
 Points communs aux trois maquettes :
 - même contenu, mot pour mot ;
 - même navigation, mêmes composants, même police ;
@@ -237,4 +239,12 @@ L'étalonnage « éclaircie » est une table de couleurs construite uniquement a
 
 Le garde-fou contenu signalera ces trois points comme des écarts. Sans accord de votre part, je les conserve tels quels.
 
-**Validé par écrit le 10/12/2026, pour P4 « Cap » seulement :** retrait de l'intro, donc du lien « Passer l'introduction » et de la barre d'intro (libellés « Introduction animée » et « Sillage-Analytix »), et menu du site fixé en haut dès l'arrivée. Également validé le même jour : le menu (et sa version mobile) passe avant l'écran d'accueil dans le code, pour être lu en premier au clavier et au lecteur d'écran ; même contenu, seul l'ordre change. L'instantané de référence de P4 en tient compte. P2 et P3 gardent leur intro ; les points 2 et 3 restent en attente.
+**Validé par écrit le 10/12/2026, pour P4 « Cap » seulement :** retrait de l'intro, donc du lien « Passer l'introduction » et de la barre d'intro (libellés « Introduction animée » et « Sillage-Analytix »), et menu du site fixé en haut dès l'arrivée. Également validé le même jour : le menu (et sa version mobile) passe avant l'écran d'accueil dans le code, pour être lu en premier au clavier et au lecteur d'écran ; même contenu, seul l'ordre change. L'instantané de référence de P4 en tient compte. P2 et P3 gardent leur intro.
+
+**Carte blanche donnée le 10/12/2026 pour les points restants. Décisions :**
+- **Ordre de P3** : validé. P3 reprend l'ordre de P2 (le bloc du héros à la même place que dans P2), avec les mêmes textes. La référence de P3 en tient compte.
+- **Point 1, intro de P2 et P3** : conservée. C'est leur signature, et la demande était de garder l'animation. P4 Cap couvre la version sans intro.
+- **Point 2, « Faites défiler »** : conservé. Sur P4, c'est la seule invitation à défiler, et c'est le défilement qui lance le ciel et l'éclatement. Sur P2 et P3, il guide l'intro épinglée. Il reste masqué aux lecteurs d'écran.
+- **Point 3, mots mis en valeur** : italique conservée. L'italique serif d'origine est déjà remplacée par la vraie italique d'Inter (fichier dédié, pas d'italique simulée), en lavande : même famille, un changement de ton sans rupture de style. La retirer aplatirait les titres.
+
+Aucune de ces décisions ne modifie le texte : le garde-fou reste à zéro écart sur P2, P3 et P4.

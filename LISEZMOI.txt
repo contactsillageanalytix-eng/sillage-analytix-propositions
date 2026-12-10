@@ -1,40 +1,67 @@
-Sillage-Analytix · trois propositions de site
+Sillage-Analytix · propositions de site (refonte de l'aspect, branche refonte-aspect)
 
-Ouvrir les pages dans Chrome, avec une connexion internet (polices, Three.js et Lenis viennent des CDN).
-Le dossier assets doit rester à côté des fichiers HTML : il contient les vidéos de la tempête.
+Le contenu est celui du site, mot pour mot : textes, liens, formulaire, pages légales.
+Seul l'aspect change. Un garde-fou le vérifie à chaque étape (voir « Outils »).
+
+LES PAGES
+
+proposition-2-nuit-cinematique.html · P2 Nuit
+  Intro au défilement sur la vidéo de la tempête, étalonnée indigo et lavande.
+  La caméra s'approche du bateau, la lanterne s'allume, des ondes partent de la coque,
+  puis le site apparaît. Le bateau part vers l'horizon en tirant un sillage de particules,
+  qui change de forme à chaque section et devient l'icône du logo en fin de page.
+
+proposition-3-eclaircie.html · P3 Éclaircie
+  La même structure et la même animation que P2, en thème clair.
+  Vidéo réétalonnée « éclaircie » avec la seule palette Sillage. Générée depuis P2.
+
+proposition-4-cap.html · P4 Cap
+  Pas d'intro : on arrive sur l'accueil, sous un ciel de nuit en pose longue.
+  L'étoile polaire a la forme de l'étincelle du logo, un voilier attend sur l'horizon.
+  Au défilement, le ciel tourne (animation CSS liée au défilement, sans calcul en JavaScript),
+  puis l'étoile éclate en nuage de points, qui reprend tout le parcours de P2.
+  Menu fixé en haut dès l'arrivée. Page la plus légère (environ 190 Ko). Générée depuis P2.
 
 proposition-1-particules.html
-  Scène de particules seule : sillage, nuage, histogramme, logo.
-  Le logo ne se forme qu'en bas de page, au moment où SILLAGE s'écrit, une fois le formulaire passé.
+  Ancienne proposition, non refondue. Conservée pour mémoire.
 
-proposition-2-nuit-cinematique.html
-  Intro vidéo de la tempête, étalonnée aux couleurs Sillage (indigo et lavande).
-  Caméra : un seul mouvement doux, on s'approche du bateau (le point de départ), puis on prend du recul.
-  Une lanterne s'allume sur le bateau, des ondes réalistes partent de la coque,
-  puis le faisceau s'élargit en flash de lumière. Le flash se retire en anneau depuis le bateau
-  et découvre directement le site : menu, titre et boutons apparaissent sur place, sans défilement en plus.
-  Le bateau reste en arrière plan, à gauche du titre, sur une eau vue légèrement de haut :
-  gerbe d'écume sous la poupe, traîne turbulente, bras en V et vagues transversales d'un vrai sillage.
-  Le bateau tangue sur la houle ; quand on descend, il part vers l'horizon en tirant son sillage,
-  qui se transforme aussitôt en nuage. Le nuage s'ordonne ensuite en mer de données (des lignes de houle),
-  dont sortent les barres de l'histogramme. L'histogramme reste derrière le formulaire
-  et ne devient logo qu'en bas de page, au moment où SILLAGE s'écrit.
+maquettes/
+  Premières maquettes d'accueil (historique, voir DESIGN.md section 6).
 
-proposition-3-eclaircie.html
-  Nouveau registre : la tempête dorée en bandes cinéma, grands textes à gauche comme la proposition 2,
-  même caméra et mêmes ondes que la proposition 2, en lumière dorée,
-  puis le faisceau s'élargit jusqu'à remplir l'écran. Le site commence dans cette lumière :
-  papier chaud, encre indigo Sillage, accents dorés, Instrument Serif, chapitres numérotés.
+OUVRIR LES PAGES
 
-assets
-  storm-indigo-960/1600/2400/2888.mp4 et storm-indigo-poster.jpg : version Sillage (proposition 2)
-  storm-or-960/1600/2400.mp4 et storm-or-poster.jpg : version dorée (proposition 3)
-  boat-indigo.png : le bateau de la vidéo, détouré, à l'origine du sillage de particules (proposition 2)
+  Les pages doivent être servies par un site, pas ouvertes par double-clic
+  (le navigateur bloque alors la lecture de la vidéo par WebGL et les modules).
+  En local, depuis ce dossier :
+    node outils/serveur.mjs . 8080
+  puis ouvrir http://127.0.0.1:8080/proposition-4-cap.html (ou une autre page).
+  Tout est hébergé dans le dossier : police Inter (assets/fonts), Three.js et Lenis (vendor).
+  Aucun appel à un CDN. Déploiement Netlify sans étape de construction.
+
+AVANT LA MISE EN LIGNE
+
+  Formulaire : la clé Web3Forms n'est pas dans les maquettes. Remplacer
+  A_REMPLACER_PAR_VOTRE_CLE_WEB3FORMS par la clé du site actuel. Sans elle,
+  un envoi affiche le message d'erreur prévu et n'arrive pas.
+  Image de partage : le site pointe vers https://sillage-analytix.fr/og-image.png.
+  Une version avec le nouveau logo est prête : assets/og/og-image.png (1200 x 630).
+  La déposer à cette même adresse ; rien à changer dans les pages.
+
+ASSETS
+
+  storm-indigo-* : vidéo et images d'attente de P2. storm-eclaircie-* : celles de P3.
+  boat-indigo : le bateau détouré, point de départ du sillage (P2, P3).
+  storm-or-* : ancienne version dorée, plus utilisée par aucune page.
+  logo/ : logo et icône officiels (outils/logo/construire-logo.py les régénère).
   La page choisit la taille de vidéo selon l'écran.
+  Vidéo source : sea-storm, GetLayers (getlayers.ai). Licence à archiver.
 
-Vidéo source : sea-storm, GetLayers (getlayers.ai).
-Formulaire : remplacer A_REMPLACER_PAR_VOTRE_CLE_WEB3FORMS par la clé Web3Forms avant la mise en ligne.
+OUTILS
 
-Ondes et lanterne (propositions 2 et 3) : elles sont calculées en WebGL sur la vidéo et demandent que la page
-soit servie par un site (ou l'aperçu). En double-cliquant le fichier en local, le navigateur bloque cette lecture :
-la vidéo s'affiche alors seule, avec les mêmes mouvements de caméra.
+  outils/instantane.mjs puis outils/compare.mjs : garde-fou contenu
+    (texte visible, liens, champs de formulaire de chaque page, comparés à instantanes/reference).
+  outils/a11y.mjs : accessibilité (axe, focus visible). outils/contraste-pixels.mjs : contrastes réels.
+  outils/p3-depuis-p2.py et outils/p4-depuis-p2.py : régénèrent P3 et P4 depuis P2.
+    Toute correction de P2 se reporte ainsi sur P3 et P4 : relancer les deux scripts.
+
+Système de design, décisions et validations : DESIGN.md. Audit de départ : AUDIT.md.
