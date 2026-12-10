@@ -267,5 +267,13 @@ rep('      col += (hash(vUv * uRes + fract(uTime) * 100.0) - 0.5) * uGrain;\n   
     '      col += (hash(vUv * uRes + fract(uTime) * 100.0) - 0.5) * uGrain * uBgA;\n      gl_FragColor = vec4(max(col, 0.0), uBgA);')
 rep('  finalPass.uniforms.uTime.value = time;', '  finalPass.uniforms.uTime.value = time;\n  finalPass.uniforms.uBgA.value = SA.bgAlpha == null ? 1 : SA.bgAlpha;')
 
+# 8. le menu (et sa version mobile) passe avant le heros dans le code, valide par ecrit le 10/12/2026 :
+#    il est fixe en haut de l'ecran, on le lit donc en premier, au clavier comme au lecteur d'ecran
+i, j = s.index('<header class="nav" id="nav">'), s.index('<main id="main">')
+assert s.count('<header class="nav" id="nav">') == 1 and i < j and s[i:j].rstrip().endswith('</div>')
+MENU = s[i:j]
+s = s[:i] + s[j:]
+rep('<div class="page">\n<section class="hero" id="top"', '<div class="page">\n' + MENU + '<section class="hero" id="top"')
+
 OUT.write_text(s, encoding='utf8')
 print(f'{OUT} genere : {n_rep} modifications')
