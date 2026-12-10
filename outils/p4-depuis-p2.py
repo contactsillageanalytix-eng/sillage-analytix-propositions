@@ -123,12 +123,45 @@ html.sky-scrub .sky-trails{animation:skyTrails 1s linear both paused;animation-d
 html.sky-scrub .sky-pole{animation:poleBurst 1s linear both paused;animation-delay:calc(var(--p,0) * -1s)}
 html.sky-scrub .sky-boat{animation:boatSail 1s linear both paused;animation-delay:calc(var(--p,0) * -1s)}
 /* menu du site fixe des l'arrivee : transparent sur le ciel, voile des qu'on defile.
-   Il garde sa place dans le code (apres le heros), seul son affichage change. */
+   Dans le code, il passe avant le heros (etape 8 plus bas). */
 .nav{position:fixed;left:0;right:0;top:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
 .nav.solid{background:none}
 .nav::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(18,16,45,.78);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);opacity:0;transition:opacity .35s var(--ease)}
 .nav.solid::before{opacity:1}
 .hero{min-height:calc(100vh - 34px);min-height:calc(100svh - 34px);padding-top:calc(72px + clamp(12px,2vw,28px))}
+
+/* TEXTES : la lecture d'abord, sur un seul theme, le curseur et le trait lumineux.
+   - Titres (h1, h2) : lisibles des l'arrivee (mots attenues), ils s'ecrivent mot a mot derriere un curseur,
+     qui clignote trois fois en fin de titre puis s'efface.
+   - Mots en italique des titres : un trait lumineux se trace dessous au passage du curseur.
+   - Paragraphes et blocs : apparition courte (0,5 s, 12 px), des qu'ils entrent a l'ecran.
+   - Coches : elles s'allument l'une apres l'autre.
+   Transformations et opacite uniquement. Sans mouvement, tout est affiche d'emblee, trait compris. */
+.tw{--st:48ms}
+.hero h1.tw{--t0:280ms}
+.tw .w{position:relative;display:inline-block;overflow:visible;vertical-align:baseline;padding:0;margin:0}
+.tw .w>span{display:inline-block;transform:none;opacity:.34;transition:opacity .3s linear}
+.tw.in .w>span{opacity:1;transition-delay:calc(var(--t0,0ms) + var(--i,0) * var(--st))}
+.tw .w::before{content:"";position:absolute;left:100%;top:.1em;bottom:.04em;width:max(2px,.055em);margin-left:.08em;border-radius:2px;
+  background:#EDE9FE;box-shadow:0 0 10px rgba(167,139,250,.9);opacity:0;pointer-events:none}
+.tw.in .w::before{animation:twPass var(--st) steps(1,end) calc(var(--t0,0ms) + var(--i,0) * var(--st)) forwards}
+.tw.in .w.end::before{animation:twBlink 1s steps(1,end) calc(var(--t0,0ms) + var(--i,0) * var(--st)) 3}
+@keyframes twPass{from{opacity:1}to{opacity:0}}
+@keyframes twBlink{0%{opacity:1}55%,100%{opacity:0}}
+.tw em .w::after{content:"";position:absolute;left:0;right:-.26em;bottom:.02em;height:max(2px,.06em);border-radius:2px;pointer-events:none;
+  background:linear-gradient(90deg,var(--vio),var(--lav));box-shadow:0 0 14px rgba(124,58,237,.8);
+  transform:scaleX(0);transform-origin:0 50%;transition:transform calc(var(--st) * 3) linear}
+.tw em .w:last-child::after,.tw em .w.eol::after{right:0}
+.tw.in em .w::after{transform:none;transition-delay:calc(var(--t0,0ms) + var(--i,0) * var(--st))}
+[data-r]{transform:translateY(12px);transition:opacity .5s var(--ease) var(--rd,0ms),transform .6s var(--ease) var(--rd,0ms)}
+.checks li[data-r]>svg,.proof svg{opacity:0;transform:scale(.3) rotate(-25deg);transition:opacity .2s linear,transform .55s cubic-bezier(.34,1.56,.64,1)}
+.checks li[data-r].in>svg{opacity:1;transform:none;transition-delay:calc(var(--rd,0ms) + 180ms)}
+.proof.in svg{opacity:1;transform:none;transition-delay:calc(var(--rd,0ms) + 220ms)}
+.proof.in span:nth-child(2) svg{transition-delay:calc(var(--rd,0ms) + 340ms)}
+.proof.in span:nth-child(3) svg{transition-delay:calc(var(--rd,0ms) + 460ms)}
+.no-js .checks li>svg,.no-js .proof svg{opacity:1;transform:none}
+/* clavier : le bloc qui recoit le focus s'affiche sans attendre */
+.now,.now *,.now *::before,.now *::after{transition:none!important}
 
 @media(max-width:760px){
   :root{--px:82%;--py:106px;--sea:64px}
@@ -140,6 +173,8 @@ html.sky-scrub .sky-boat{animation:boatSail 1s linear both paused;animation-dela
   .sky-turn,.sky-trails,.sky-pole,.sky-boat{animation:none!important}
   .sky-stars,.spk,.sky-glint,.sky-line,.sky-bob,.sky-star,.sky-star svg,.sky-halo{animation:none}
   .nav::before{transition:none}
+  .tw .w>span,.tw em .w::after,.checks li[data-r]>svg,.proof svg{opacity:1!important;transform:none!important}
+  .tw .w::before{content:none}
 }
 '''
 
@@ -274,6 +309,23 @@ assert s.count('<header class="nav" id="nav">') == 1 and i < j and s[i:j].rstrip
 MENU = s[i:j]
 s = s[:i] + s[j:]
 rep('<div class="page">\n<section class="hero" id="top"', '<div class="page">\n' + MENU + '<section class="hero" id="top"')
+
+# 9. textes : les titres s'ecrivent derriere un curseur (lisibles des le depart), apparitions plus courtes et plus tot
+rep("document.addEventListener('focusin', e => { const r = e.target.closest && e.target.closest('[data-r]:not(.in), .split:not(.in)'); if (r && !r.closest('[data-pin]')) { r.style.transitionDuration = r.style.transitionDelay = '0s'; r.classList.add('in'); r.querySelectorAll('.w>span').forEach(s => s.style.transitionDuration = s.style.transitionDelay = '0s'); } });",
+    "document.addEventListener('focusin', e => { const r = e.target.closest && e.target.closest('[data-r]:not(.in), .tw:not(.in)'); if (r && !r.closest('[data-pin]')) { r.classList.add('now', 'in'); requestAnimationFrame(() => requestAnimationFrame(() => r.classList.remove('now'))); } });")
+rep('''/* ---------- titres mot a mot ---------- */
+$$('.split').forEach(h => {''', '''/* ---------- titres : ils s'ecrivent mot a mot derriere un curseur, en restant lisibles ---------- */
+$$('.hero h1, main h2').forEach(h => {
+  h.classList.add('tw');''')
+rep("  walk(h); h.querySelectorAll('.w>span').forEach((s, i) => s.style.transitionDelay = i * 40 + 'ms');\n});",
+    "  walk(h); const ws = h.querySelectorAll('.w'); ws.forEach((w, i) => w.style.setProperty('--i', i)); if (ws.length) ws[ws.length - 1].classList.add('end');\n});\n"
+    "/* trait sous les mots en italique : il s'arrete net en fin de ligne (pas de bout qui depasse) */\n"
+    "const twEol = () => $$('.tw em .w').forEach(w => { const n = w.nextElementSibling; w.classList.toggle('eol', !!n && n.offsetTop !== w.offsetTop); });\n"
+    "twEol(); if (document.fonts) document.fonts.ready.then(twEol);\n"
+    "let twR = 0; addEventListener('resize', () => { clearTimeout(twR); twR = setTimeout(twEol, 150); });")
+rep("}), { threshold: .15, rootMargin: '0px 0px -5% 0px' });", "}), { threshold: 0, rootMargin: '0px' });")
+rep("$$('[data-r], .split, #tgrid, #footTiles, #ctaTiles, #heroTiles').forEach(el => { if (el.hasAttribute('data-r')) { const sib = [...el.parentElement.children].filter(c => c.hasAttribute('data-r')); el.style.transitionDelay = Math.min(sib.indexOf(el), 5) * 70 + 'ms'; }",
+    "$$('[data-r], .tw, #tgrid, #footTiles, #ctaTiles, #heroTiles').forEach(el => { if (el.hasAttribute('data-r')) { const sib = [...el.parentElement.children].filter(c => c.hasAttribute('data-r')); el.style.setProperty('--rd', (el.closest('.hero') ? 300 : 0) + Math.min(sib.indexOf(el), 3) * 60 + 'ms'); }")
 
 OUT.write_text(s, encoding='utf8')
 print(f'{OUT} genere : {n_rep} modifications')

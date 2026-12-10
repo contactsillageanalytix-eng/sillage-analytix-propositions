@@ -117,8 +117,16 @@ Les courbes :
 - les tuiles SILLAGE, qui basculent une seule fois ;
 - les ondes, la lanterne, la vidéo d'ambiance et la scène de P4, en boucle mais **mises en pause hors écran** et quand l'onglet est masqué.
 
+**Textes de P4 (le curseur et le trait lumineux) :**
+- les titres (h1, h2) sont lisibles dès le premier rendu, mots atténués à 34 % : ils s'écrivent mot à mot (48 ms par mot) derrière un curseur, qui clignote trois fois en fin de titre puis s'efface ;
+- sous les mots en italique des titres, un trait lumineux (violet vers lavande) se trace au passage du curseur, et s'arrête net en fin de ligne ;
+- les paragraphes et les blocs arrivent en 0,5 s sur 12 px, dès qu'un pixel entre à l'écran, décalés de 60 ms (3 au plus) ;
+- les coches des listes et du héros s'allument l'une après l'autre ;
+- un bloc qui reçoit le focus au clavier s'affiche sans attendre ;
+- contraste mesuré sur les pixels des lettres, trait compris : 5,6:1 au pire.
+
 **Ce qui ne s'anime jamais :**
-- le titre principal en opacité (le LCP n'attend pas d'animation) ;
+- le titre principal n'est jamais masqué (le LCP n'attend pas d'animation) ;
 - le texte en cours de lecture ;
 - la mise en page, les couleurs, les ombres et les largeurs ;
 - le défilement : ni épinglage, ni défilement détourné, ni parallaxe sur le texte ;
@@ -127,7 +135,7 @@ Les courbes :
 **Version calme** (`prefers-reduced-motion`) :
 - aucune vidéo, le poster fixe la remplace ;
 - aucune boucle ;
-- les tuiles et les textes sont affichés d'emblée ;
+- les tuiles et les textes sont affichés d'emblée (sur P4, le trait sous les mots en italique reste, sans curseur) ;
 - P4 affiche les 5 arcs fixes du logo.
 
 **Vidéo :**
