@@ -8,7 +8,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const outFile = process.argv[2] || 'audit/a11y.json';
 const base = process.argv[3] || 'http://127.0.0.1:8080/';
 const libs = process.env.LIBS || '';
-const pages = (process.env.PAGES || 'proposition-2-nuit-cinematique.html,proposition-3-eclaircie.html').split(',');
+const pages = (process.env.PAGES || 'proposition-2-nuit-cinematique.html,proposition-3-eclaircie.html,proposition-4-cap.html').split(',');
 const axeSrc = readFileSync(join(libs, 'axe-core/axe.min.js'), 'utf8');
 
 const browser = await chromium.launch();
