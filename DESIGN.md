@@ -117,9 +117,9 @@ Les courbes :
 - les tuiles SILLAGE, qui basculent une seule fois ;
 - les ondes, la lanterne, la vidéo d'ambiance et la scène de P4, en boucle mais **mises en pause hors écran** et quand l'onglet est masqué.
 
-**Textes de P4 (le curseur et le trait lumineux) :**
-- les titres (h1, h2) sont lisibles dès le premier rendu, mots atténués à 34 % : ils s'écrivent mot à mot (48 ms par mot) derrière un curseur, qui clignote trois fois en fin de titre puis s'efface ;
-- sous les mots en italique des titres, un trait lumineux (violet vers lavande) se trace au passage du curseur, et s'arrête net en fin de ligne ;
+**Textes, sur toutes les propositions (le curseur et le trait lumineux) :**
+- les titres (h1, h2) sont lisibles dès le premier rendu, mots atténués à 34 % : ils s'écrivent mot à mot (48 ms par mot) derrière un curseur, qui clignote trois fois en fin de titre puis s'efface. Sur P2 et P3, le titre du héros, caché sous l'intro au chargement, part de zéro quand l'intro le révèle ;
+- sous les mots en italique des titres, un trait Violet lumineux se trace au passage du curseur, et s'arrête net en fin de ligne. Les grandes phrases de l'intro de P2 et P3 gardent leur défilement et reçoivent le même trait quand elles sont en place ;
 - les paragraphes et les blocs arrivent en 0,5 s sur 12 px, dès qu'un pixel entre à l'écran, décalés de 60 ms (3 au plus) ;
 - les coches des listes et du héros s'allument l'une après l'autre ;
 - un bloc qui reçoit le focus au clavier s'affiche sans attendre ;

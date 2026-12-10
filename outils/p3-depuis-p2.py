@@ -28,6 +28,9 @@ h1 em,h2 em,h3 em,.def li em,.mm em{color:var(--violet)}
 h2,.sub,.hero h1,.slogan,.lead,.def .word,.def li{text-shadow:var(--halo)}
 .split{filter:drop-shadow(0 0 16px rgba(255,255,255,.85))}
 .slogan{color:var(--indigo)}
+/* textes : curseur et trait a l'encre sur fond clair (les phrases de l'intro, sur la video, gardent leur lueur) */
+.tw .w::before{box-shadow:0 0 8px rgba(124,58,237,.35)}
+.tw em .w::after{box-shadow:0 0 10px rgba(124,58,237,.3)}
 .hero{background:radial-gradient(70% 55% at 50% 45%,rgba(255,255,255,.78) 0%,rgba(255,255,255,.3) 60%,transparent 80%)}
 .btn-o{background:rgba(255,255,255,.78)}
 .btn-o::before{background:var(--il)}

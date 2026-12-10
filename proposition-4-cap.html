@@ -450,13 +450,43 @@ body.no-webgl .flogo{display:block}
 .viz.playing *,.viz.playing *::before,.viz.playing *::after,.panes.playing *,.panes.playing *::before,.panes.playing *::after{animation-play-state:running}
 
 /* apparition */
-[data-r]{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+/* Textes : la lecture d'abord, sur un seul theme, le curseur et le trait lumineux.
+   - Paragraphes et blocs : apparition courte (0,5 s, 12 px) des qu'ils entrent a l'ecran, decales de 60 ms (3 au plus).
+   - Titres (h1, h2) : lisibles des l'arrivee (mots attenues), ils s'ecrivent mot a mot derriere un curseur,
+     qui clignote trois fois en fin de titre puis s'efface.
+   - Mots en italique des titres et des phrases de l'intro : un trait lumineux se trace dessous.
+   - Coches : elles s'allument l'une apres l'autre.
+   Transformations et opacite uniquement. Sans mouvement, tout est affiche d'emblee, trait compris. */
+[data-r]{opacity:0;transform:translateY(12px);transition:opacity .5s var(--ease) var(--rd,0ms),transform .6s var(--ease) var(--rd,0ms)}
 [data-r].in{opacity:1;transform:none}
 .no-js [data-r]{opacity:1;transform:none}
 .split{text-shadow:none!important;filter:drop-shadow(0 2px 22px rgba(0,0,0,.55))}
-.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
-.split .w>span{display:inline-block;transform:translateY(105%);transition:transform .9s var(--ease)}
-.split.in .w>span{transform:none}
+.tw{--st:48ms}
+.hero h1.tw{--t0:280ms}
+.tw .w,.beat em .w{position:relative;display:inline-block;vertical-align:baseline}
+.tw .w>span{display:inline-block;opacity:.34;transition:opacity .3s linear}
+.tw.in .w>span{opacity:1;transition-delay:calc(var(--t0,0ms) + var(--i,0) * var(--st))}
+/* P2, P3 : le heros est cache sous l'intro au chargement, ses mots partent de zero (pas de decalage compte pendant le chargement des polices) */
+[data-pin] .tw:not(.in) .w>span{opacity:0}
+.tw .w::before{content:"";position:absolute;left:100%;top:.1em;bottom:.04em;width:max(2px,.055em);margin-left:.08em;border-radius:2px;
+  background:currentColor;box-shadow:0 0 10px rgba(167,139,250,.9);opacity:0;pointer-events:none}
+.tw.in .w::before{animation:twPass var(--st) steps(1,end) calc(var(--t0,0ms) + var(--i,0) * var(--st)) forwards}
+.tw.in .w.end::before{animation:twBlink 1s steps(1,end) calc(var(--t0,0ms) + var(--i,0) * var(--st)) 3}
+@keyframes twPass{from{opacity:1}to{opacity:0}}
+@keyframes twBlink{0%{opacity:1}55%,100%{opacity:0}}
+.tw em .w::after,.beat em .w::after{content:"";position:absolute;left:0;right:-.24em;bottom:.02em;height:max(2px,.06em);border-radius:2px;pointer-events:none;
+  background:var(--vio);box-shadow:0 0 14px rgba(124,58,237,.8);
+  transform:scaleX(0);transform-origin:0 50%;transition:transform calc(var(--st,48ms) * 3) linear}
+.tw em .w:last-child::after,.tw em .w.eol::after,.beat em .w:last-child::after,.beat em .w.eol::after{right:0}
+.tw.in em .w::after,.beat.lit em .w::after{transform:none;transition-delay:calc(var(--t0,0ms) + var(--i,0) * var(--st,48ms))}
+.checks li[data-r]>svg,.proof svg{opacity:0;transform:scale(.3) rotate(-25deg);transition:opacity .2s linear,transform .55s cubic-bezier(.34,1.56,.64,1)}
+.checks li[data-r].in>svg{opacity:1;transform:none;transition-delay:calc(var(--rd,0ms) + 180ms)}
+.proof.in svg{opacity:1;transform:none;transition-delay:calc(var(--rd,0ms) + 220ms)}
+.proof.in span:nth-child(2) svg{transition-delay:calc(var(--rd,0ms) + 340ms)}
+.proof.in span:nth-child(3) svg{transition-delay:calc(var(--rd,0ms) + 460ms)}
+.no-js .checks li>svg,.no-js .proof svg{opacity:1;transform:none}
+/* clavier : le bloc qui recoit le focus s'affiche sans attendre */
+.now,.now *,.now *::before,.now *::after{transition:none!important}
 
 @media(max-width:1060px){
   .links,.lang,.nav .btn{display:none}.burger{display:grid}
@@ -502,7 +532,9 @@ body.no-webgl .flogo{display:block}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
-  [data-r],.split .w>span{opacity:1!important;transform:none!important;filter:none!important}
+  [data-r],.tw .w>span{opacity:1!important;transform:none!important;filter:none!important}
+  .tw em .w::after,.checks li[data-r]>svg,.proof svg{opacity:1!important;transform:none!important}
+  .tw .w::before{content:none}
 }
 
 /* PROPOSITION 2 · Nuit cinematique : Inter seule, titres legers, italiques lavande, intro ocean de nuit */
@@ -609,39 +641,6 @@ html.sky-scrub .sky-boat{animation:boatSail 1s linear both paused;animation-dela
 .nav.solid::before{opacity:1}
 .hero{min-height:calc(100vh - 34px);min-height:calc(100svh - 34px);padding-top:calc(72px + clamp(12px,2vw,28px))}
 
-/* TEXTES : la lecture d'abord, sur un seul theme, le curseur et le trait lumineux.
-   - Titres (h1, h2) : lisibles des l'arrivee (mots attenues), ils s'ecrivent mot a mot derriere un curseur,
-     qui clignote trois fois en fin de titre puis s'efface.
-   - Mots en italique des titres : un trait lumineux se trace dessous au passage du curseur.
-   - Paragraphes et blocs : apparition courte (0,5 s, 12 px), des qu'ils entrent a l'ecran.
-   - Coches : elles s'allument l'une apres l'autre.
-   Transformations et opacite uniquement. Sans mouvement, tout est affiche d'emblee, trait compris. */
-.tw{--st:48ms}
-.hero h1.tw{--t0:280ms}
-.tw .w{position:relative;display:inline-block;overflow:visible;vertical-align:baseline;padding:0;margin:0}
-.tw .w>span{display:inline-block;transform:none;opacity:.34;transition:opacity .3s linear}
-.tw.in .w>span{opacity:1;transition-delay:calc(var(--t0,0ms) + var(--i,0) * var(--st))}
-.tw .w::before{content:"";position:absolute;left:100%;top:.1em;bottom:.04em;width:max(2px,.055em);margin-left:.08em;border-radius:2px;
-  background:#EDE9FE;box-shadow:0 0 10px rgba(167,139,250,.9);opacity:0;pointer-events:none}
-.tw.in .w::before{animation:twPass var(--st) steps(1,end) calc(var(--t0,0ms) + var(--i,0) * var(--st)) forwards}
-.tw.in .w.end::before{animation:twBlink 1s steps(1,end) calc(var(--t0,0ms) + var(--i,0) * var(--st)) 3}
-@keyframes twPass{from{opacity:1}to{opacity:0}}
-@keyframes twBlink{0%{opacity:1}55%,100%{opacity:0}}
-.tw em .w::after{content:"";position:absolute;left:0;right:-.26em;bottom:.02em;height:max(2px,.06em);border-radius:2px;pointer-events:none;
-  background:linear-gradient(90deg,var(--vio),var(--lav));box-shadow:0 0 14px rgba(124,58,237,.8);
-  transform:scaleX(0);transform-origin:0 50%;transition:transform calc(var(--st) * 3) linear}
-.tw em .w:last-child::after,.tw em .w.eol::after{right:0}
-.tw.in em .w::after{transform:none;transition-delay:calc(var(--t0,0ms) + var(--i,0) * var(--st))}
-[data-r]{transform:translateY(12px);transition:opacity .5s var(--ease) var(--rd,0ms),transform .6s var(--ease) var(--rd,0ms)}
-.checks li[data-r]>svg,.proof svg{opacity:0;transform:scale(.3) rotate(-25deg);transition:opacity .2s linear,transform .55s cubic-bezier(.34,1.56,.64,1)}
-.checks li[data-r].in>svg{opacity:1;transform:none;transition-delay:calc(var(--rd,0ms) + 180ms)}
-.proof.in svg{opacity:1;transform:none;transition-delay:calc(var(--rd,0ms) + 220ms)}
-.proof.in span:nth-child(2) svg{transition-delay:calc(var(--rd,0ms) + 340ms)}
-.proof.in span:nth-child(3) svg{transition-delay:calc(var(--rd,0ms) + 460ms)}
-.no-js .checks li>svg,.no-js .proof svg{opacity:1;transform:none}
-/* clavier : le bloc qui recoit le focus s'affiche sans attendre */
-.now,.now *,.now *::before,.now *::after{transition:none!important}
-
 @media(max-width:760px){
   :root{--px:82%;--py:106px;--sea:64px}
   .hero{padding-top:146px;padding-bottom:124px}
@@ -652,8 +651,6 @@ html.sky-scrub .sky-boat{animation:boatSail 1s linear both paused;animation-dela
   .sky-turn,.sky-trails,.sky-pole,.sky-boat{animation:none!important}
   .sky-stars,.spk,.sky-glint,.sky-line,.sky-bob,.sky-star,.sky-star svg,.sky-halo{animation:none}
   .nav::before{transition:none}
-  .tw .w>span,.tw em .w::after,.checks li[data-r]>svg,.proof svg{opacity:1!important;transform:none!important}
-  .tw .w::before{content:none}
 }
 
 
@@ -1131,16 +1128,18 @@ let boardStarted = false;
 new IntersectionObserver(([e], o) => { if (e.isIntersecting && !boardStarted) { boardStarted = true; setTimeout(() => showTask(TASKS[0], true), 600); o.disconnect(); } }, { threshold: .3 }).observe(fb);
 
 /* ---------- titres : ils s'ecrivent mot a mot derriere un curseur, en restant lisibles ---------- */
-$$('.hero h1, main h2').forEach(h => {
-  h.classList.add('tw');
+const splitWords = h => {
   const walk = n => [...n.childNodes].forEach(c => {
     if (c.nodeType === 3) { const f = document.createDocumentFragment();
       c.textContent.split(/(\s+)/).forEach(t => { if (!t) return; if (/^\s+$/.test(t)) { f.append(t); return; } const w = document.createElement('span'); w.className = 'w'; const s = document.createElement('span'); s.textContent = t; w.append(s); f.append(w); });
       c.replaceWith(f); } else if (c.nodeType === 1) walk(c); });
-  walk(h); const ws = h.querySelectorAll('.w'); ws.forEach((w, i) => w.style.setProperty('--i', i)); if (ws.length) ws[ws.length - 1].classList.add('end');
-});
+  walk(h); const ws = h.querySelectorAll('.w'); ws.forEach((w, i) => w.style.setProperty('--i', i)); return ws;
+};
+$$('.hero h1, main h2').forEach(h => { h.classList.add('tw'); const ws = splitWords(h); if (ws.length) ws[ws.length - 1].classList.add('end'); });
+/* phrases de l'intro : seul le trait sous les mots en italique, trace quand la phrase est en place */
+$$('.beat em').forEach(splitWords);
 /* trait sous les mots en italique : il s'arrete net en fin de ligne (pas de bout qui depasse) */
-const twEol = () => $$('.tw em .w').forEach(w => { const n = w.nextElementSibling; w.classList.toggle('eol', !!n && n.offsetTop !== w.offsetTop); });
+const twEol = () => $$('.tw em .w, .beat em .w').forEach(w => { const n = w.nextElementSibling; w.classList.toggle('eol', !!n && n.offsetTop !== w.offsetTop); });
 twEol(); if (document.fonts) document.fonts.ready.then(twEol);
 let twR = 0; addEventListener('resize', () => { clearTimeout(twR); twR = setTimeout(twEol, 150); });
 
