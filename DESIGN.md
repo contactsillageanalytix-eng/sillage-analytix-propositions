@@ -213,7 +213,7 @@ Les courbes :
 
 ## 6. Les directions proposées (section d'accueil)
 
-> Historique : ces maquettes d'accueil (dossier `maquettes/`) ont servi à choisir une direction. Les pages complètes en cours sont `proposition-2-nuit-cinematique.html` (P2 Nuit), `proposition-3-eclaircie.html` (P3 Éclaircie) et `proposition-4-cap.html` (P4 Cap). « P4 · Onde » ci-dessous n'a pas été poursuivie ; son numéro est repris par P4 Cap, qui garde l'idée d'un accueil sans intro (ciel de nuit en CSS lié au défilement, puis le nuage de points de P2).
+> Historique : ces maquettes d'accueil (dossier `maquettes/`) ont servi à choisir une direction. Les pages complètes en cours sont `proposition-2-nuit-cinematique.html` (P2 Nuit), `proposition-3-eclaircie.html` (P3 Éclaircie) et `proposition-4-cap.html` (P4 Cap), avec sa version claire `proposition-4-cap-clair.html` (même page, ciel de jour dessiné à l'encre, particules en encre comme sur P3). « P4 · Onde » ci-dessous n'a pas été poursuivie ; son numéro est repris par P4 Cap, qui garde l'idée d'un accueil sans intro (ciel de nuit en CSS lié au défilement, puis le nuage de points de P2).
 
 Points communs aux trois maquettes :
 - même contenu, mot pour mot ;

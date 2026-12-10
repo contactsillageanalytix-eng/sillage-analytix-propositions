@@ -22,6 +22,11 @@ proposition-4-cap.html · P4 Cap
   puis l'étoile éclate en nuage de points, qui reprend tout le parcours de P2.
   Menu fixé en haut dès l'arrivée. Page la plus légère (environ 190 Ko). Générée depuis P2.
 
+proposition-4-cap-clair.html · P4 Cap, version claire
+  La même page que P4 Cap, de jour : le ciel est dessiné à l'encre sur papier Violet clair
+  (étoiles en points d'encre, étoile du cap Violet, voilier Indigo), et le nuage de points
+  devient de l'encre, comme sur P3. Générée depuis P3.
+
 proposition-1-particules.html
   Ancienne proposition, non refondue. Conservée pour mémoire.
 
@@ -62,6 +67,9 @@ OUTILS
     (texte visible, liens, champs de formulaire de chaque page, comparés à instantanes/reference).
   outils/a11y.mjs : accessibilité (axe, focus visible). outils/contraste-pixels.mjs : contrastes réels.
   outils/p3-depuis-p2.py et outils/p4-depuis-p2.py : régénèrent P3 et P4 depuis P2.
-    Toute correction de P2 se reporte ainsi sur P3 et P4 : relancer les deux scripts.
+    Toute correction de P2 se reporte ainsi sur P3 et P4 : relancer les scripts dans cet ordre :
+      python3 outils/p3-depuis-p2.py
+      python3 outils/p4-depuis-p2.py
+      python3 outils/p4-depuis-p2.py --clair   (version claire de P4, faite à partir de P3)
 
 Système de design, décisions et validations : DESIGN.md. Audit de départ : AUDIT.md.

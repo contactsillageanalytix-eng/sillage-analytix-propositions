@@ -11,7 +11,7 @@ const out = process.argv[2] || 'instantanes/courant';
 const base = process.argv[3] || 'http://127.0.0.1:8080/';
 // LIBS : dossier node_modules contenant three@0.143.0 et lenis@1.3.23, servi à la place d'unpkg si le CDN est inaccessible
 const libs = process.env.LIBS || '';
-const pages = (process.env.PAGES || 'proposition-2-nuit-cinematique.html,proposition-3-eclaircie.html,proposition-4-cap.html').split(',');
+const pages = (process.env.PAGES || 'proposition-2-nuit-cinematique.html,proposition-3-eclaircie.html,proposition-4-cap.html,proposition-4-cap-clair.html').split(',');
 
 mkdirSync(out, { recursive: true });
 const browser = await chromium.launch();

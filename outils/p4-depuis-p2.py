@@ -11,13 +11,19 @@ Le ciel est anime par le defilement en CSS seul (animation-timeline: scroll()), 
 compositeur. Sans cette fonction, un repli rejoue les memes animations a la main.
 
 Usage : python3 outils/p4-depuis-p2.py   (depuis la racine du depot)
+
+Version claire : python3 outils/p4-depuis-p2.py --clair
+  part de proposition-3-eclaircie.html (P2 en theme clair, a regenerer d'abord avec p3-depuis-p2.py)
+  et ecrit proposition-4-cap-clair.html : meme page, ciel de jour dessine a l'encre (carte celeste
+  sur papier Violet clair), particules en encre comme sur P3.
 """
 import re
 import sys
 from pathlib import Path
 
-SRC = Path('proposition-2-nuit-cinematique.html')
-OUT = Path('proposition-4-cap.html')
+CLAIR = '--clair' in sys.argv
+SRC = Path('proposition-3-eclaircie.html' if CLAIR else 'proposition-2-nuit-cinematique.html')
+OUT = Path('proposition-4-cap-clair.html' if CLAIR else 'proposition-4-cap.html')
 s = SRC.read_text(encoding='utf8')
 n_rep = 0
 
@@ -175,7 +181,7 @@ const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
 const sky = $('#sky'), pole = $('.sky-pole'), turn = $('#skyTurn'), svgS = $('#skyStars'), svgT = $('#skyTrails');
 const rng = a => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
-const COLS = ['#F5F3FF', '#F5F3FF', '#E0E7FF', '#C7D2FE', '#A78BFA'];
+const COLS = ['#F5F3FF', '#F5F3FF', '#E0E7FF', '#C7D2FE', '#A78BFA'], AK = 1;
 const SPK = [[.14, .2, 12], [.37, .09, 9], [.6, .34, 11], [.93, .58, 10], [.05, .5, 9]];
 
 let built = '';
@@ -188,7 +194,7 @@ function buildSky(){
   let st = '', tr = '';
   for (let i = 0; i < n; i++) {
     const x = rnd() * LW, y = rnd() * LH, b = Math.pow(rnd(), 2.4);
-    const rad = .35 + b * 1.3 + (rnd() < .015 ? .9 : 0), a = .2 + .8 * Math.pow(rnd(), 1.3) * (.45 + .55 * b);
+    const rad = .35 + b * 1.3 + (rnd() < .015 ? .9 : 0), a = (.2 + .8 * Math.pow(rnd(), 1.3) * (.45 + .55 * b)) * AK;
     const c = COLS[Math.floor(rnd() * COLS.length)];
     st += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad.toFixed(2)}" fill="${c}" fill-opacity="${a.toFixed(2)}"/>`;
     const dx = x - cx, dy = y - cy, rho = Math.hypot(dx, dy), phi = Math.atan2(dy, dx);
@@ -235,8 +241,42 @@ SA.introTick();
 </script>
 '''
 
+CSS_CLAIR = r'''
+/* VERSION CLAIRE · Cap de jour : le meme ciel, dessine a l'encre sur papier Violet clair.
+   Les etoiles sont des points d'encre, l'etoile du cap une etincelle Violet, la mer et le voilier en Indigo. */
+.sky{background:radial-gradient(40% 36% at var(--px) var(--py),rgba(124,58,237,.16),rgba(79,70,229,.06) 45%,transparent 72%),
+    linear-gradient(180deg,#FFFFFF 0%,#F5F3FF 50%,#EEF2FF 100%)}
+.spk{color:var(--violet)}
+.sky-star svg{filter:drop-shadow(0 0 8px rgba(124,58,237,.45))}
+.sky-halo{background:radial-gradient(closest-side,rgba(124,58,237,.24),rgba(79,70,229,.1) 38%,rgba(124,58,237,.03) 64%,transparent)}
+.sky-flare,.sky-flare::after{background:linear-gradient(90deg,transparent,rgba(79,70,229,.12) 30%,rgba(79,70,229,.6) 50%,rgba(79,70,229,.12) 70%,transparent)}
+.sky-sea{background:linear-gradient(180deg,#E0E7FF 0%,#EEF2FF 55%,#F5F3FF 100%)}
+.sky-sea::before{background:repeating-linear-gradient(180deg,rgba(79,70,229,.12) 0 1px,transparent 1px 9px)}
+.sky-glint{background:repeating-linear-gradient(180deg,rgba(79,70,229,.6) 0 2px,transparent 2px 8px)}
+.sky-line{background:linear-gradient(90deg,transparent,rgba(79,70,229,.35) 16%,rgba(124,58,237,.95) var(--px),rgba(79,70,229,.3) 97%,transparent);box-shadow:0 0 12px 1px rgba(124,58,237,.25)}
+.sky-wake{background:linear-gradient(90deg,transparent,rgba(79,70,229,.6))}
+/* menu : transparent sur le ciel, voile clair des qu'on defile, comme la version sombre */
+.nav,.nav.solid{background:none}
+.nav::before{background:rgba(255,255,255,.86)}
+/* heros : un voile blanc doux sous le texte, pour lire au-dessus des etoiles */
+.hero{background:radial-gradient(52% 44% at 50% 46%,rgba(255,255,255,.6) 0%,rgba(255,255,255,.2) 60%,transparent 80%)}
+'''
+
+if CLAIR:
+    def sw(t, a, b):
+        assert t.count(a) == 1, a[:60]
+        return t.replace(a, b)
+    SKY = sw(SKY, '<stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#ECE8FF"/><stop offset="1" stop-color="#A78BFA"/>',
+             '<stop offset="0" stop-color="#A78BFA"/><stop offset=".4" stop-color="#7C3AED"/><stop offset="1" stop-color="#4F46E5"/>')
+    HZ = sw(HZ, '<stop offset="0" stop-color="#6d5fd6"/><stop offset="1" stop-color="#d9d2ff"/>', '<stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#A78BFA"/>')
+    HZ = sw(HZ, 'fill="#eeeaff" opacity=".92"', 'fill="#7C3AED" opacity=".85"')
+    HZ = sw(HZ, 'fill="#e6e0ff"', 'fill="#1E1B4B"')
+    HZ = sw(HZ, 'fill="#0b0a22" stroke="#c4b5fd"', 'fill="#1E1B4B" stroke="#4F46E5"')
+    JS_CAP = sw(JS_CAP, "const COLS = ['#F5F3FF', '#F5F3FF', '#E0E7FF', '#C7D2FE', '#A78BFA'], AK = 1;",
+                "const COLS = ['#1E1B4B', '#4F46E5', '#4F46E5', '#7C3AED', '#6B7280'], AK = .9;")
+
 # 1. en-tete : plus d'image de tempete a precharger
-cut('<link rel="preload" as="image" type="image/avif" imagesrcset="assets/storm-indigo-poster-960.avif', 'fetchpriority="high">\n')
+cut('<link rel="preload" as="image" type="image/avif" imagesrcset="assets/storm-' + ('eclaircie' if CLAIR else 'indigo') + '-poster-960.avif', 'fetchpriority="high">\n')
 # 2. styles : intro et bateau de P2 retires, ciel du cap ajoute
 cut('/* intro : tempete etalonnee indigo */', '.istage{display:none}.nav{opacity:1;pointer-events:auto}}\n', CSS_CAP)
 cut('/* le bateau de la video, a la poupe du sillage de particules */', '.pboat .bow{animation:none}}\n')
@@ -259,12 +299,26 @@ rep('  vGlow = ring * waveAmt + push + foam * (1.0 - t1);', '  vGlow = ring * wa
 #    les particules s'ajoutent a la lumiere du ciel (alpha premultiplie)
 rep("new THREE.WebGLRenderer({ canvas, antialias:false, alpha:false, powerPreference:'high-performance' })",
     "new THREE.WebGLRenderer({ canvas, antialias:false, alpha:true, powerPreference:'high-performance' })")
-rep('    uGrain:{value:CONFIG.grain}, uVignette:{value:CONFIG.vignette}, uAberration:{value:CONFIG.aberration},\n  },',
-    '    uGrain:{value:CONFIG.grain}, uVignette:{value:CONFIG.vignette}, uAberration:{value:CONFIG.aberration}, uBgA:{value:1},\n  },')
+if CLAIR:
+    rep('    uGrain:{value:CONFIG.grain}, uVignette:{value:CONFIG.vignette}, uAberration:{value:CONFIG.aberration}, uLight:{value:CONFIG.light ? 1 : 0},\n  },',
+        '    uGrain:{value:CONFIG.grain}, uVignette:{value:CONFIG.vignette}, uAberration:{value:CONFIG.aberration}, uLight:{value:CONFIG.light ? 1 : 0}, uBgA:{value:1},\n  },')
+else:
+    rep('    uGrain:{value:CONFIG.grain}, uVignette:{value:CONFIG.vignette}, uAberration:{value:CONFIG.aberration},\n  },',
+        '    uGrain:{value:CONFIG.grain}, uVignette:{value:CONFIG.vignette}, uAberration:{value:CONFIG.aberration}, uBgA:{value:1},\n  },')
 rep('uniform float uGrain; uniform float uVignette; uniform float uAberration;', 'uniform float uGrain; uniform float uVignette; uniform float uAberration; uniform float uBgA;')
-rep('      vec3 col = bg + scene;', '      vec3 col = bg * uBgA + scene;')
-rep('      col += (hash(vUv * uRes + fract(uTime) * 100.0) - 0.5) * uGrain;\n      gl_FragColor = vec4(col, 1.0);',
-    '      col += (hash(vUv * uRes + fract(uTime) * 100.0) - 0.5) * uGrain * uBgA;\n      gl_FragColor = vec4(max(col, 0.0), uBgA);')
+if CLAIR:
+    # encre sur un canevas transparent : la transmission T assombrit le ciel CSS dessous (alpha = 1 - T moyen),
+    # la teinte de l'encre passe par la couleur (fond suppose proche du ciel clair) ; le fond de la scene arrive avec uBgA
+    rep('      vec3 col = uLight > 0.5 ? bg * exp(-scene * 1.35) : bg + scene;',
+        '      vec3 T = exp(-scene * 1.35); float Tm = (T.r + T.g + T.b) / 3.0;\n'
+        '      vec3 col = uLight > 0.5 ? bg * uBgA * T + bg * (1.0 - uBgA) * (T - Tm) : bg * uBgA + scene;\n'
+        '      float A = uLight > 0.5 ? 1.0 - (1.0 - uBgA) * Tm : uBgA;')
+    rep('      col += (hash(vUv * uRes + fract(uTime) * 100.0) - 0.5) * uGrain;\n      gl_FragColor = vec4(col, 1.0);',
+        '      col += (hash(vUv * uRes + fract(uTime) * 100.0) - 0.5) * uGrain * uBgA;\n      gl_FragColor = vec4(max(col, 0.0), A);')
+else:
+    rep('      vec3 col = bg + scene;', '      vec3 col = bg * uBgA + scene;')
+    rep('      col += (hash(vUv * uRes + fract(uTime) * 100.0) - 0.5) * uGrain;\n      gl_FragColor = vec4(col, 1.0);',
+        '      col += (hash(vUv * uRes + fract(uTime) * 100.0) - 0.5) * uGrain * uBgA;\n      gl_FragColor = vec4(max(col, 0.0), uBgA);')
 rep('  finalPass.uniforms.uTime.value = time;', '  finalPass.uniforms.uTime.value = time;\n  finalPass.uniforms.uBgA.value = SA.bgAlpha == null ? 1 : SA.bgAlpha;')
 
 # 8. le menu (et sa version mobile) passe avant le heros dans le code, valide par ecrit le 10/12/2026 :
@@ -274,6 +328,10 @@ assert s.count('<header class="nav" id="nav">') == 1 and i < j and s[i:j].rstrip
 MENU = s[i:j]
 s = s[:i] + s[j:]
 rep('<div class="page">\n<section class="hero" id="top"', '<div class="page">\n' + MENU + '<section class="hero" id="top"')
+
+# 9. version claire : le ciel de jour, place apres le bloc Eclaircie de P3 pour passer devant
+if CLAIR:
+    rep('\n</style>', '\n' + CSS_CLAIR + '</style>')
 
 OUT.write_text(s, encoding='utf8')
 print(f'{OUT} genere : {n_rep} modifications')
