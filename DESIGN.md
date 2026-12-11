@@ -24,7 +24,7 @@ Maquettes de la section d'accueil : `maquettes/p2-nuit.html`, `maquettes/p3-ecla
 | Nom | Valeur | Origine | Usage |
 |---|---|---|---|
 | Lavande | `#A98BF2` | fin du dégradé du logo | accent et focus **sur fond sombre uniquement** |
-| Départ du logo | `#5B4FE6` | début du dégradé du logo | dégradés décoratifs (tuiles P4) |
+| Départ du logo | `#5B4FE6` | début du dégradé du logo | dégradés décoratifs |
 | Nuit profonde | `#12102D` | Nuit plus 40 % de noir | fonds derrière la vidéo uniquement |
 | Texte teinté | `rgba(30, 27, 75, .74)` | Nuit à 74 % | texte secondaire sur fond teinté, trame ou dégradé clair |
 
@@ -105,7 +105,7 @@ Minimum absolu : 13 px, et seulement pour les étiquettes en capitales. Les titr
 | `--d-1` | 120 ms | appui (bouton qui s'enfonce) |
 | `--d-2` | 240 ms | survol, ouverture du menu |
 | `--d-3` | 480 ms | apparition d'un bloc |
-| `--d-4` | 900 ms | entrée du héros, tuiles |
+| `--d-4` | 900 ms | entrée du héros, sillage des mots signature |
 
 Les courbes :
 - `--ease-out` `cubic-bezier(.16, 1, .3, 1)` : tout ce qui entre ou réagit ;
@@ -114,7 +114,7 @@ Les courbes :
 **Ce qui s'anime :**
 - seulement `transform` et `opacity` ;
 - les apparitions du héros, une seule fois, décalées de 80 ms ;
-- les tuiles SILLAGE, qui basculent une seule fois ;
+- les mots signature (SILLAGE en haut et en pied de page, 1 HEURE, MERCI), une seule fois : un point de lumière passe sous le mot et trace un trait violet derrière lui (le sillage), chaque lettre monte au moment où il passe sous elle. Au repos, le trait et le point restent. En pied de page, le sillage repasse au survol ;
 - les ondes, la lanterne, la vidéo d'ambiance et la scène de P4, en boucle mais **mises en pause hors écran** et quand l'onglet est masqué.
 
 **Textes, sur toutes les propositions (le curseur et le trait lumineux) :**
@@ -122,6 +122,7 @@ Les courbes :
 - sous les mots en italique des titres, un trait Violet lumineux se trace au passage du curseur, et s'arrête net en fin de ligne. Les grandes phrases de l'intro de P2 et P3 gardent leur défilement et reçoivent le même trait quand elles sont en place ;
 - les paragraphes et les blocs arrivent en 0,5 s sur 12 px, dès qu'un pixel entre à l'écran, décalés de 60 ms (3 au plus) ;
 - les coches des listes et du héros s'allument l'une après l'autre ;
+- le tableau du diagnostic écrit sa réponse en vrai texte, caractère par caractère, ligne après ligne, derrière le même curseur que les titres (19 ms par caractère). Le curseur n'est allumé que pendant son passage. Sur mobile, la réponse reste en texte simple, sans animation ;
 - un bloc qui reçoit le focus au clavier s'affiche sans attendre ;
 - contraste mesuré sur les pixels des lettres, trait compris : 5,6:1 au pire.
 
@@ -135,7 +136,7 @@ Les courbes :
 **Version calme** (`prefers-reduced-motion`) :
 - aucune vidéo, le poster fixe la remplace ;
 - aucune boucle ;
-- les tuiles et les textes sont affichés d'emblée (sur P4, le trait sous les mots en italique reste, sans curseur) ;
+- les mots signature, le tableau et les textes sont affichés d'emblée, sans curseur ; les traits (sous les mots en italique et sous les mots signature) restent ;
 - P4 affiche les 5 arcs fixes du logo.
 
 **Vidéo :**
@@ -208,7 +209,8 @@ Les courbes :
 
 ### Autres composants
 
-- **Tuiles SILLAGE** : `role="img"` et `aria-label="Sillage"` sur le conteneur, lettres masquées aux lecteurs d'écran. Une bascule unique, puis immobiles.
+- **Mots signature** (SILLAGE, 1 HEURE) : `role="img"` et `aria-label` sur le conteneur, lettres, trait et point masqués aux lecteurs d'écran. Le MERCI du formulaire et le SILLAGE du pied de page sont décoratifs : le titre qui suit porte le sens.
+- **Tableau du diagnostic** : les lettres animées sont masquées aux lecteurs d'écran ; la réponse est lue une fois, en phrases, dans une zone annoncée (`aria-live`).
 - **Lien d'évitement** : hors écran, il glisse en vue au focus (transform).
 
 ## 6. Les directions proposées (section d'accueil)

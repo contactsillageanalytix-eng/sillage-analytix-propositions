@@ -38,8 +38,10 @@ h2,.sub,.hero h1,.slogan,.lead,.def .word,.def li{text-shadow:var(--halo)}
 .nav.solid{background:rgba(255,255,255,.88)}
 .chip[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:#fff}
 .fboard{background:#fff}
-.fcells .tile::after{background:rgba(30,27,75,.12)}
-.fcells .tile{color:var(--nuit)}.fcells .tile.on{color:#fff}
+/* sillage des mots signature et curseur du tableau : a l'encre violette sur fond clair */
+.tiles .hd{background:var(--violet);box-shadow:0 0 0 calc(var(--hd) * .45) rgba(124,58,237,.14),0 0 calc(var(--hd) * 2) rgba(124,58,237,.45)}
+.fval .c::before{box-shadow:0 0 8px rgba(124,58,237,.35)}
+.ftiles .tiles{text-shadow:var(--halo)}
 .kick{color:var(--indigo);background:rgba(255,255,255,.82);padding:5px 12px;border-radius:999px;box-shadow:0 0 0 1px var(--line) inset}
 .tab[aria-selected=true]{box-shadow:0 0 0 1px rgba(79,70,229,.45) inset,var(--sh-2)}
 .panes{background:rgba(255,255,255,.62)}
