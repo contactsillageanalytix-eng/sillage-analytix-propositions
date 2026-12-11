@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="fr" data-theme="nuit" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette P2 · Nuit · Sillage-Analytix</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12102D">
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
+<link rel="icon" type="image/svg+xml" href="../assets/logo/sillage-analytix-logo.svg">
+<link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/avif" fetchpriority="high"
+  imagesrcset="../assets/storm-indigo-poster-960.avif 960w, ../assets/storm-indigo-poster-1600.avif 1600w" imagesizes="(min-width: 1024px) 90vw, 100vw">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<style>
+/* ---------- Héros P2 · Nuit ---------- */
+.hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  min-height: 100svh; display: flex; align-items: flex-end;
+  padding: calc(var(--nav-h) + var(--s-8)) 0 var(--s-8);
+  background: var(--nuit-profonde);
+}
+.hero-media { position: absolute; inset: 0; z-index: -1; }
+.hero-frame { position: absolute; inset: 0; }
+.hero-frame picture, .hero-frame img, .hero-frame video {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--px, 22%) 50%;
+}
+.hero-frame video { opacity: 0; transition: opacity 1.2s var(--ease-out); }
+.hero-frame video.is-playing { opacity: 1; }
+/* voile : le texte reste lisible quel que soit l'instant de la vidéo */
+.hero-media::after {
+  content: ''; position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgba(18, 16, 45, .78) 0%, rgba(18, 16, 45, .5) 70%, rgba(18, 16, 45, .2) 100%),
+    linear-gradient(180deg, rgba(18, 16, 45, .5) 0%, transparent 30%, rgba(18, 16, 45, .7) 62%, var(--nuit-profonde) 100%);
+}
+
+/* ondes sur l'eau, depuis le bateau (point de départ) */
+.ripples { position: absolute; left: var(--bx, 50%); top: var(--by, 86%); width: 0; height: 0; pointer-events: none; }
+.ripples i {
+  position: absolute; left: -110px; top: -22px; width: 220px; height: 44px; border-radius: 50%;
+  border: 1.5px solid rgba(245, 243, 255, .75);
+  transform: scale(.08); opacity: 0;
+  animation: ripple 5.4s var(--ease-out) infinite;
+}
+.ripples i:nth-child(2) { animation-delay: 1.8s; }
+.ripples i:nth-child(3) { animation-delay: 3.6s; }
+.ripples b {
+  position: absolute; left: -40px; top: -40px; width: 80px; height: 80px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(245, 243, 255, .9), rgba(169, 139, 242, .35) 45%, transparent);
+  animation: lantern 3.6s var(--ease-in-out) infinite alternate;
+}
+@keyframes ripple { 0% { transform: scale(.08); opacity: 0; } 12% { opacity: .9; } 100% { transform: scale(var(--rs, 3.2)); opacity: 0; } }
+@keyframes lantern { from { opacity: .55; transform: scale(.85); } to { opacity: 1; transform: scale(1.05); } }
+.is-paused .ripples i, .is-paused .ripples b, .is-paused .tile { animation-play-state: paused; }
+
+.hero-inner { position: relative; }
+.hero-copy { max-width: 640px; }
+
+/* tuiles SILLAGE : ornement, équivalent texte via role="img" */
+.tiles { display: flex; gap: 6px; margin-bottom: var(--s-5); perspective: 600px; }
+.tile {
+  display: grid; place-items: center; width: 30px; height: 38px; border-radius: 7px;
+  background: linear-gradient(180deg, rgba(79, 70, 229, .95), rgba(79, 70, 229, .7));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 6px 16px -6px rgba(79, 70, 229, .8);
+  color: var(--blanc); font-size: 1rem; font-weight: 500; line-height: 1;
+  position: relative;
+}
+.tile::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: rgba(18, 16, 45, .45); }
+.js .tile { opacity: 0; transform: rotateX(-90deg); transform-origin: 50% 50%; animation: flip .7s var(--ease-out) forwards; animation-delay: calc(200ms + var(--i) * 70ms); }
+@keyframes flip { to { opacity: 1; transform: none; } }
+
+.hero h1 { max-width: 17ch; font-size: min(var(--fs-display), 8.4svh); }
+.slogan { margin-top: var(--s-5); font-size: var(--fs-h3); font-weight: var(--fw-title); line-height: 1.3; color: var(--title); letter-spacing: -.015em; }
+.lead { margin-top: var(--s-4); max-width: 54ch; color: var(--text-2); font-size: var(--fs-lead); line-height: 1.55; }
+.ctas { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-6); }
+.hero .proof { margin-top: var(--s-5); }
+
+/* les trois temps de l'ancienne intro, en légende sur l'eau */
+.beats {
+  position: absolute; z-index: 1; left: var(--bx-hero, 70%); bottom: 22px; transform: translateX(-50%);
+  display: none; width: max-content; max-width: 28ch; text-align: center;
+  font-size: var(--fs-small); line-height: 1.5; color: var(--text-2);
+}
+.js .beats span { display: inline-block; opacity: 0; transform: translateY(6px); }
+.js .beats span.on { opacity: 1; transform: none; transition: opacity var(--d-3) var(--ease-out), transform var(--d-3) var(--ease-out); }
+
+@media (min-width: 640px) {
+  .ctas .btn { min-width: 0; }
+}
+@media (max-width: 639px) {
+  .ctas .btn { width: 100%; }
+}
+@media (min-width: 1024px) {
+  .hero { align-items: center; padding: calc(var(--nav-h) + var(--s-6)) 0 var(--s-8); }
+  /* le faisceau passe à droite du texte : le cadre vidéo est décalé */
+  .hero-frame { left: 34%; right: -16%; --px: 50%; }
+  .hero-media::after {
+    background:
+      linear-gradient(90deg, var(--nuit-profonde) 0%, var(--nuit-profonde) 30%, rgba(18, 16, 45, .55) 46%, rgba(18, 16, 45, 0) 62%),
+      linear-gradient(180deg, rgba(18, 16, 45, .5) 0%, transparent 22%, transparent 70%, var(--nuit-profonde) 100%);
+  }
+  .beats { display: block; }
+  .ripples { --rs: 4.2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ripples i { display: none; }
+  .js .tile { opacity: 1; transform: none; animation: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".18"/><path d="M8 12.5l2.6 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Sillage-Analytix, accueil"><img src="../assets/logo/sillage-analytix-logo.svg" width="30" height="30" alt="">Sillage-Analytix</a>
+    <nav class="nav-links" aria-label="Navigation principale"><a href="#approche">Notre approche</a><a href="#solutions">Solutions</a><a href="#formation">Formation</a><a href="#exemple">Analytix</a><a href="#questions">Questions</a></nav>
+    <a class="lang" href="#" lang="en" title="English">EN</a>
+    <a class="btn btn--primary btn--sm" href="#contact">Réserver un point gratuit</a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" inert>
+  <button class="burger menu-close" aria-label="Fermer le menu"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <a href="#approche">Notre approche</a><a href="#solutions">Solutions</a><a href="#formation">Formation</a><a href="#exemple">Analytix</a><a href="#questions">Questions</a>
+  <a class="btn btn--primary" href="#contact">Réserver un point gratuit</a>
+</div>
+
+<main id="main">
+  <section class="hero" id="top" data-anim-scope>
+    <div class="hero-media" aria-hidden="true">
+      <div class="hero-frame" id="frame">
+        <picture>
+          <source type="image/avif" srcset="../assets/storm-indigo-poster-960.avif 960w, ../assets/storm-indigo-poster-1600.avif 1600w" sizes="(min-width: 1024px) 90vw, 100vw">
+          <source type="image/webp" srcset="../assets/storm-indigo-poster-960.webp 960w, ../assets/storm-indigo-poster-1600.webp 1600w" sizes="(min-width: 1024px) 90vw, 100vw">
+          <img src="../assets/storm-indigo-poster-960.webp" width="1600" height="1194" alt="" fetchpriority="high" decoding="async">
+        </picture>
+        <video id="video" muted playsinline loop preload="none" tabindex="-1"></video>
+        <div class="ripples" id="ripples"><b></b><i></i><i></i><i></i></div>
+      </div>
+    </div>
+
+    <div class="wrap hero-inner" data-reveal-root>
+      <div class="hero-copy">
+        <div class="tiles" role="img" aria-label="Sillage"><span class="tile" style="--i:0" aria-hidden="true">S</span><span class="tile" style="--i:1" aria-hidden="true">I</span><span class="tile" style="--i:2" aria-hidden="true">L</span><span class="tile" style="--i:3" aria-hidden="true">L</span><span class="tile" style="--i:4" aria-hidden="true">A</span><span class="tile" style="--i:5" aria-hidden="true">G</span><span class="tile" style="--i:6" aria-hidden="true">E</span></div>
+        <h1 class="t-display">L'intelligence artificielle au service des entreprises, <em>à Lyon et en Auvergne-Rhône-Alpes.</em></h1>
+        <p class="slogan" data-reveal style="--i:1">Vous tenez la barre. On s'occupe du reste.</p>
+        <p class="lead" data-reveal style="--i:2">Nous aidons les entreprises à utiliser l'IA pour gagner du temps, avec un formateur certifié Qualiopi, sans remplacer l'humain. Tout commence par un point gratuit d'une heure, en visio.</p>
+        <div class="ctas" data-reveal style="--i:3"><a class="btn btn--primary" href="#contact">Réserver mon point gratuit <svg aria-hidden="true"><use href="#arr"/></svg></a><a class="btn btn--secondary" href="#approche">Découvrir notre approche</a></div>
+        <div class="proof" data-reveal style="--i:4"><span><svg aria-hidden="true"><use href="#chk"/></svg>Formations IA</span><span><svg aria-hidden="true"><use href="#chk"/></svg>Agents et automatisations</span><span><svg aria-hidden="true"><use href="#chk"/></svg>Applications et sites internet</span></div>
+      </div>
+    </div>
+
+    <p class="beats" id="beats"><span>Un point de départ,</span> <span>une heure ensemble,</span> <span>puis des effets qui s'élargissent.</span></p>
+  </section>
+</main>
+
+<script src="../js/site.js"></script>
+<script>
+(() => {
+  const frame = document.getElementById('frame');
+  const ripples = document.getElementById('ripples');
+  const BOAT = { x: .502, y: .862 }, NAT = { w: 1600, h: 1194 };
+  const place = () => {
+    const px = parseFloat(getComputedStyle(frame).getPropertyValue('--px')) / 100 || .5;
+    const p = SA.coverPoint(frame, NAT.w, NAT.h, BOAT.x, BOAT.y, px);
+    ripples.style.setProperty('--bx', p.x + 'px');
+    ripples.style.setProperty('--by', p.y + 'px');
+    ripples.style.scale = Math.max(.55, Math.min(1.2, p.scale));
+    document.getElementById('top').style.setProperty('--bx-hero', (frame.offsetLeft + p.x) + 'px');
+  };
+  place();
+  addEventListener('resize', place, { passive: true });
+
+  SA.ambientVideo(document.getElementById('video'), {
+    sources: s => [
+      { src: `../assets/storm-indigo-${s}.webm`, type: 'video/webm; codecs="av01.0.05M.08"' },
+      { src: `../assets/storm-indigo-${s}.mp4`, type: 'video/mp4' }
+    ]
+  });
+
+  /* les trois temps s'allument une fois, puis restent fixes */
+  const beats = [...document.querySelectorAll('#beats span')];
+  if (SA.reducedMotion()) beats.forEach(b => b.classList.add('on'));
+  else beats.forEach((b, i) => setTimeout(() => b.classList.add('on'), 1400 + i * 1300));
+})();
+</script>
+</body>
+</html>

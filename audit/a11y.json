@@ -1,0 +1,2122 @@
+{
+ "proposition-2-nuit-cinematique.html": {
+  "375": {
+   "axe": {
+    "violations": [
+     {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "n": 1,
+      "nodes": [
+       "#mm · Focusable content should be disabled, be removed from the DOM, or not be hidden with aria-hidden"
+      ]
+     },
+     {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "n": 1,
+      "nodes": [
+       "#ctaTiles · "
+      ]
+     },
+     {
+      "id": "region",
+      "impact": "moderate",
+      "help": "All page content should be contained by landmarks",
+      "n": 1,
+      "nodes": [
+       "#mbar · Some page content is not contained by landmarks"
+      ]
+     }
+    ],
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "n": 180,
+      "nodes": [
+       "#heroTiles > .on.tile[data-c=\"S\"] > .h.t > span · Element content is too short to determine if it is actual text content",
+       "#heroTiles > .on.tile[data-c=\"I\"] > .h.t > span · Element content is too short to determine if it is actual text content",
+       "#heroTiles > .on.tile[data-c=\"L\"]:nth-child(3) > .h.t > span · Element content is too short to determine if it is actual text content",
+       ".on.tile[data-c=\"L\"]:nth-child(4) > .h.t > span · Element content is too short to determine if it is actual text content",
+       "#heroTiles > .on.tile[data-c=\"A\"] > .h.t > span · Element content is too short to determine if it is actual text content",
+       "#heroTiles > .on.tile[data-c=\"G\"] > .h.t > span · Element content is too short to determine if it is actual text content"
+      ]
+     }
+    ]
+   },
+   "tabs": [
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "150x42"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "339x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "339x52"
+    },
+    {
+     "el": "a#iskip.iskip",
+     "text": "Passer l'introductionPasser",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "99x42"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "160x30"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#mmx.burger",
+     "text": "Fermer le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x57"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x57"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x57"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x57"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x57"
+    },
+    {
+     "el": "a",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x106"
+    },
+    {
+     "el": "button.chip",
+     "text": "Relancer les devis",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Comptes rendus",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "139x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former les équipes",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "157x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Accueillir un arrivant",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "167x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Retrouver un document",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "186x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Suivre les chiffres",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "148x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tâches répétitives",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Logiciels trop chers",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "160x40"
+    },
+    {
+     "el": "a#diagCta.btn",
+     "text": "Parler de « relancer les devis »",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "270x42"
+    },
+    {
+     "el": "button#t1.tab",
+     "text": "1Point expressOn repère ensemble les tâc",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "339x278"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tout",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "61x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Automatiser",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "112x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Rédiger",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "83x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0.54,
+     "inView": true,
+     "size": "79x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Piloter",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0.87,
+     "inView": true,
+     "size": "75x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Organiser",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0.96,
+     "inView": true,
+     "size": "96x40"
+    },
+    {
+     "el": "a.btn",
+     "text": "En parler pendant le point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "313x52"
+    },
+    {
+     "el": "div#file.file",
+     "text": "PDFexport_ventes_2026.pdfAquitaine Distr",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "237x66"
+    },
+    {
+     "el": "button#useDemo",
+     "text": "importer le fichier de démo",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "176x22"
+    },
+    {
+     "el": "a",
+     "text": "Voir son profil LinkedIn",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "155x19"
+    },
+    {
+     "el": "input#q",
+     "text": "",
+     "focusStyle": "box-shadow",
+     "opacity": 0,
+     "inView": false,
+     "size": "339x54"
+    },
+    {
+     "el": "button#fq0",
+     "text": "Combien coûte le point express ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x90"
+    },
+    {
+     "el": "button#fq1",
+     "text": "Comment se déroule-t-il ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x78"
+    },
+    {
+     "el": "button#fq2",
+     "text": "Faut-il des compétences techniques ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x90"
+    },
+    {
+     "el": "button#fq3",
+     "text": "La formation est-elle finançable ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x90"
+    },
+    {
+     "el": "button#fq4",
+     "text": "Combien coûte une solution sur mesure ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x90"
+    },
+    {
+     "el": "button#fq5",
+     "text": "Comment mes données sont-elles protégées",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x90"
+    },
+    {
+     "el": "button#fq6",
+     "text": "Où intervenez-vous ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x78"
+    },
+    {
+     "el": "button#fq7",
+     "text": "L'IA va-t-elle remplacer mes salariés ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x90"
+    },
+    {
+     "el": "button#copy.copy",
+     "text": "Copier l'adresse",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "134x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Relancer les devis",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Comptes rendus",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "139x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former les équipes",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "157x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Accueillir un arrivant",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "167x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Retrouver un document",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "186x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Suivre les chiffres",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "148x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tâches répétitives",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Logiciels trop chers",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "160x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Formation des équipes",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "180x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Autre sujet",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "104x40"
+    },
+    {
+     "el": "textarea#msg",
+     "text": "",
+     "focusStyle": "box-shadow",
+     "opacity": 0,
+     "inView": false,
+     "size": "235x100"
+    },
+    {
+     "el": "button#next.btn",
+     "text": "Continuer",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "147x52"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "160x30"
+    },
+    {
+     "el": "a",
+     "text": "Mentions légales",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "109x22"
+    },
+    {
+     "el": "a",
+     "text": "Confidentialité",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "93x22"
+    },
+    {
+     "el": "a",
+     "text": "Cookies",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "51x22"
+    },
+    {
+     "el": "a",
+     "text": "Conditions d'utilisation",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "144x22"
+    }
+   ]
+  },
+  "1280": {
+   "axe": {
+    "violations": [
+     {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "n": 1,
+      "nodes": [
+       "#mm · Focusable content should be disabled, be removed from the DOM, or not be hidden with aria-hidden"
+      ]
+     },
+     {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "n": 1,
+      "nodes": [
+       "#ctaTiles · "
+      ]
+     }
+    ],
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "n": 239,
+      "nodes": [
+       "#heroTiles > .on.tile[data-c=\"E\"] > .h.t > span · Element content is too short to determine if it is actual text content",
+       ".on.tile[data-c=\"D\"]:nth-child(2) > .h.t > span · Element content is too short to determine if it is actual text content",
+       ".on.tile[data-c=\"D\"]:nth-child(2) > .b.h > span · Element content is too short to determine if it is actual text content",
+       "#heroTiles > .on.tile[data-c=\"A\"] > .h.t > span · Element content is too short to determine if it is actual text content",
+       "#heroTiles > .on.tile[data-c=\"A\"] > .b.h > span · Element content is too short to determine if it is actual text content",
+       "#heroTiles > .on.tile[data-c=\"L\"] > .h.t > span · Element content is too short to determine if it is actual text content"
+      ]
+     }
+    ]
+   },
+   "tabs": [
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "150x42"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0.02,
+     "inView": true,
+     "size": "267x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "233x52"
+    },
+    {
+     "el": "a#iskip.iskip",
+     "text": "Passer l'introductionPasser",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0.96,
+     "inView": true,
+     "size": "188x42"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "160x30"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "129x41"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "88x41"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "92x41"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "79x41"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "93x41"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "33x37"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "204x42"
+    },
+    {
+     "el": "button#mmx.burger",
+     "text": "Fermer le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x57"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x57"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x57"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x57"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x57"
+    },
+    {
+     "el": "a",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x57"
+    },
+    {
+     "el": "button.chip",
+     "text": "Relancer les devis",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Comptes rendus",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "139x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former les équipes",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "157x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Accueillir un arrivant",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "167x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Retrouver un document",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "186x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Suivre les chiffres",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "148x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tâches répétitives",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Logiciels trop chers",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "160x40"
+    },
+    {
+     "el": "a#diagCta.btn",
+     "text": "Parler de « relancer les devis »",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "270x42"
+    },
+    {
+     "el": "button#t1.tab",
+     "text": "1Point expressOn repère ensemble les tâc",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "489x196"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tout",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "61x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Automatiser",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "112x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Rédiger",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "83x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "79x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Piloter",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "75x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Organiser",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0.63,
+     "inView": true,
+     "size": "96x40"
+    },
+    {
+     "el": "a.btn",
+     "text": "En parler pendant le point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "313x52"
+    },
+    {
+     "el": "div#file.file",
+     "text": "PDFexport_ventes_2026.pdfAquitaine Distr",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "237x66"
+    },
+    {
+     "el": "button#useDemo",
+     "text": "importer le fichier de démo",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "176x22"
+    },
+    {
+     "el": "a",
+     "text": "Voir son profil LinkedIn",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "155x19"
+    },
+    {
+     "el": "input#q",
+     "text": "",
+     "focusStyle": "box-shadow",
+     "opacity": 0,
+     "inView": false,
+     "size": "433x54"
+    },
+    {
+     "el": "button#fq0",
+     "text": "Combien coûte le point express ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq1",
+     "text": "Comment se déroule-t-il ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq2",
+     "text": "Faut-il des compétences techniques ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq3",
+     "text": "La formation est-elle finançable ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq4",
+     "text": "Combien coûte une solution sur mesure ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq5",
+     "text": "Comment mes données sont-elles protégées",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq6",
+     "text": "Où intervenez-vous ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq7",
+     "text": "L'IA va-t-elle remplacer mes salariés ?",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#copy.copy",
+     "text": "Copier l'adresse",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "134x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Relancer les devis",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Comptes rendus",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "139x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former les équipes",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "157x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Accueillir un arrivant",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "167x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Retrouver un document",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "186x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Suivre les chiffres",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "148x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tâches répétitives",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0.37,
+     "inView": true,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Logiciels trop chers",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0.82,
+     "inView": true,
+     "size": "160x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Formation des équipes",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 0.97,
+     "inView": true,
+     "size": "180x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Autre sujet",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "104x40"
+    },
+    {
+     "el": "textarea#msg",
+     "text": "",
+     "focusStyle": "box-shadow",
+     "opacity": 1,
+     "inView": true,
+     "size": "504x100"
+    }
+   ]
+  }
+ },
+ "proposition-3-eclaircie.html": {
+  "375": {
+   "axe": {
+    "violations": [
+     {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "n": 1,
+      "nodes": [
+       "#mm · Focusable content should be disabled, be removed from the DOM, or not be hidden with aria-hidden"
+      ]
+     },
+     {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "n": 1,
+      "nodes": [
+       "#ctaTiles · "
+      ]
+     },
+     {
+      "id": "region",
+      "impact": "moderate",
+      "help": "All page content should be contained by landmarks",
+      "n": 1,
+      "nodes": [
+       "#mbar · Some page content is not contained by landmarks"
+      ]
+     }
+    ],
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "n": 70,
+      "nodes": [
+       "span[data-c=\"S\"] > .h.t > span · Element content is too short to determine if it is actual text content",
+       "span[data-c=\"I\"] > .h.t > span · Element content is too short to determine if it is actual text content",
+       ".on.tile[data-c=\"L\"]:nth-child(3) > .h.t > span · Element content is too short to determine if it is actual text content",
+       ".on.tile[data-c=\"L\"]:nth-child(4) > .h.t > span · Element content is too short to determine if it is actual text content",
+       "span[data-c=\"A\"] > .h.t > span · Element content is too short to determine if it is actual text content",
+       "span[data-c=\"G\"] > .h.t > span · Element content is too short to determine if it is actual text content"
+      ]
+     }
+    ]
+   },
+   "tabs": [
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "152x42"
+    },
+    {
+     "el": "a#iskip.iskip",
+     "text": "Passer l'introductionPasser",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.93,
+     "inView": true,
+     "size": "98x42"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "157x30"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "44x44"
+    },
+    {
+     "el": "button#mmx.burger",
+     "text": "Fermer le menu",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x60"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x60"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x60"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x60"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x60"
+    },
+    {
+     "el": "a",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "315x112"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "339x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "339x52"
+    },
+    {
+     "el": "button.chip",
+     "text": "Relancer les devis",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "147x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Comptes rendus",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.25,
+     "inView": true,
+     "size": "140x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former les équipes",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.67,
+     "inView": true,
+     "size": "155x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Accueillir un arrivant",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.84,
+     "inView": true,
+     "size": "165x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Retrouver un document",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.93,
+     "inView": true,
+     "size": "186x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Suivre les chiffres",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.97,
+     "inView": true,
+     "size": "146x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tâches répétitives",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.99,
+     "inView": true,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Logiciels trop chers",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "158x40"
+    },
+    {
+     "el": "a#diagCta.btn",
+     "text": "En parler pendant le point gratuit",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "281x42"
+    },
+    {
+     "el": "button#t1.tab",
+     "text": "1Point expressOn repère ensemble les tâc",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "339x278"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tout",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "62x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Automatiser",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "113x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Rédiger",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "83x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "80x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Piloter",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.25,
+     "inView": true,
+     "size": "75x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Organiser",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.67,
+     "inView": true,
+     "size": "97x40"
+    },
+    {
+     "el": "a.btn",
+     "text": "En parler pendant le point gratuit",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "308x52"
+    },
+    {
+     "el": "div#file.file",
+     "text": "PDFexport_ventes_2026.pdfAquitaine Distr",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "230x66"
+    },
+    {
+     "el": "button#useDemo",
+     "text": "importer le fichier de démo",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "176x22"
+    },
+    {
+     "el": "a",
+     "text": "Voir son profil LinkedIn",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "153x18"
+    },
+    {
+     "el": "input#q",
+     "text": "",
+     "focusStyle": "box-shadow",
+     "opacity": 0,
+     "inView": false,
+     "size": "339x54"
+    },
+    {
+     "el": "button#fq0",
+     "text": "Combien coûte le point express ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x78"
+    },
+    {
+     "el": "button#fq1",
+     "text": "Comment se déroule-t-il ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x78"
+    },
+    {
+     "el": "button#fq2",
+     "text": "Faut-il des compétences techniques ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x78"
+    },
+    {
+     "el": "button#fq3",
+     "text": "La formation est-elle finançable ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x78"
+    },
+    {
+     "el": "button#fq4",
+     "text": "Combien coûte une solution sur mesure ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x90"
+    },
+    {
+     "el": "button#fq5",
+     "text": "Comment mes données sont-elles protégées",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x90"
+    },
+    {
+     "el": "button#fq6",
+     "text": "Où intervenez-vous ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x78"
+    },
+    {
+     "el": "button#fq7",
+     "text": "L'IA va-t-elle remplacer mes salariés ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "303x78"
+    },
+    {
+     "el": "button#copy.copy",
+     "text": "Copier l'adresse",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "132x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Relancer les devis",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "147x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Comptes rendus",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "140x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former les équipes",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "155x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Accueillir un arrivant",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "165x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Retrouver un document",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "186x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Suivre les chiffres",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "146x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tâches répétitives",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Logiciels trop chers",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "158x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Formation des équipes",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "180x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Autre sujet",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "103x40"
+    },
+    {
+     "el": "textarea#msg",
+     "text": "",
+     "focusStyle": "box-shadow",
+     "opacity": 0,
+     "inView": false,
+     "size": "235x100"
+    },
+    {
+     "el": "button#next.btn",
+     "text": "Continuer",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "147x52"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "157x30"
+    },
+    {
+     "el": "a",
+     "text": "Mentions légales",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "108x22"
+    },
+    {
+     "el": "a",
+     "text": "Confidentialité",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "95x22"
+    },
+    {
+     "el": "a",
+     "text": "Cookies",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "52x22"
+    },
+    {
+     "el": "a",
+     "text": "Conditions d'utilisation",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "147x22"
+    }
+   ]
+  },
+  "1280": {
+   "axe": {
+    "violations": [
+     {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "n": 1,
+      "nodes": [
+       "#mm · Focusable content should be disabled, be removed from the DOM, or not be hidden with aria-hidden"
+      ]
+     },
+     {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "n": 1,
+      "nodes": [
+       "#ctaTiles · "
+      ]
+     },
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "n": 2,
+      "nodes": [
+       ".lang · Element has insufficient color contrast of 3.36 (foreground color: #867f90, background color: #f5efe4, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "#cue > span · Element has insufficient color contrast of 3.36 (foreground color: #867f90, background color: #f5efe4, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+      ]
+     }
+    ],
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "n": 70,
+      "nodes": [
+       "span[data-c=\"S\"] > .h.t > span · Element content is too short to determine if it is actual text content",
+       "span[data-c=\"I\"] > .h.t > span · Element content is too short to determine if it is actual text content",
+       ".on.tile[data-c=\"L\"]:nth-child(3) > .h.t > span · Element content is too short to determine if it is actual text content",
+       ".on.tile[data-c=\"L\"]:nth-child(4) > .h.t > span · Element content is too short to determine if it is actual text content",
+       "span[data-c=\"A\"] > .h.t > span · Element content is too short to determine if it is actual text content",
+       "span[data-c=\"G\"] > .h.t > span · Element content is too short to determine if it is actual text content"
+      ]
+     }
+    ]
+   },
+   "tabs": [
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "152x42"
+    },
+    {
+     "el": "a#iskip.iskip",
+     "text": "Passer l'introductionPasser",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.86,
+     "inView": true,
+     "size": "188x42"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "157x30"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "131x41"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "88x41"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x41"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "81x41"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "94x41"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "34x37"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "201x42"
+    },
+    {
+     "el": "button#mmx.burger",
+     "text": "Fermer le menu",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x60"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x60"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x60"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x60"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x60"
+    },
+    {
+     "el": "a",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "1220x60"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "264x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "231x52"
+    },
+    {
+     "el": "button.chip",
+     "text": "Relancer les devis",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "147x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Comptes rendus",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "140x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former les équipes",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.54,
+     "inView": true,
+     "size": "155x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Accueillir un arrivant",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.78,
+     "inView": true,
+     "size": "165x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Retrouver un document",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.89,
+     "inView": true,
+     "size": "186x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Suivre les chiffres",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.95,
+     "inView": true,
+     "size": "146x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tâches répétitives",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.98,
+     "inView": true,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Logiciels trop chers",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.99,
+     "inView": true,
+     "size": "158x40"
+    },
+    {
+     "el": "a#diagCta.btn",
+     "text": "En parler pendant le point gratuit",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "281x42"
+    },
+    {
+     "el": "button#t1.tab",
+     "text": "1Point expressOn repère ensemble les tâc",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 1,
+     "inView": false,
+     "size": "489x196"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tout",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "62x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Automatiser",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "113x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Rédiger",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "83x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "80x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Piloter",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "75x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Organiser",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.43,
+     "inView": true,
+     "size": "97x40"
+    },
+    {
+     "el": "a.btn",
+     "text": "En parler pendant le point gratuit",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "308x52"
+    },
+    {
+     "el": "div#file.file",
+     "text": "PDFexport_ventes_2026.pdfAquitaine Distr",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "230x66"
+    },
+    {
+     "el": "button#useDemo",
+     "text": "importer le fichier de démo",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "176x22"
+    },
+    {
+     "el": "a",
+     "text": "Voir son profil LinkedIn",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "153x18"
+    },
+    {
+     "el": "input#q",
+     "text": "",
+     "focusStyle": "box-shadow",
+     "opacity": 0,
+     "inView": false,
+     "size": "433x54"
+    },
+    {
+     "el": "button#fq0",
+     "text": "Combien coûte le point express ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq1",
+     "text": "Comment se déroule-t-il ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq2",
+     "text": "Faut-il des compétences techniques ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq3",
+     "text": "La formation est-elle finançable ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq4",
+     "text": "Combien coûte une solution sur mesure ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq5",
+     "text": "Comment mes données sont-elles protégées",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq6",
+     "text": "Où intervenez-vous ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#fq7",
+     "text": "L'IA va-t-elle remplacer mes salariés ?",
+     "focusStyle": "outline rgb(138, 79, 18) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "597x78"
+    },
+    {
+     "el": "button#copy.copy",
+     "text": "Copier l'adresse",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "132x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Relancer les devis",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "147x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Comptes rendus",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "140x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Former les équipes",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "155x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Accueillir un arrivant",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "165x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Retrouver un document",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "186x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Suivre les chiffres",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": false,
+     "size": "146x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Tâches répétitives",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0,
+     "inView": true,
+     "size": "151x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Logiciels trop chers",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.37,
+     "inView": true,
+     "size": "158x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Formation des équipes",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.67,
+     "inView": true,
+     "size": "180x40"
+    },
+    {
+     "el": "button.chip",
+     "text": "Autre sujet",
+     "focusStyle": "outline rgb(180, 107, 30) 2px",
+     "opacity": 0.88,
+     "inView": true,
+     "size": "103x40"
+    },
+    {
+     "el": "textarea#msg",
+     "text": "",
+     "focusStyle": "box-shadow",
+     "opacity": 0.94,
+     "inView": true,
+     "size": "504x100"
+    }
+   ]
+  }
+ }
+}
