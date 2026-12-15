@@ -203,7 +203,7 @@ Les courbes :
 |---|---|
 | Repos | hauteur 44 px, rayon 999, bordure `--line` |
 | Survol | fond Violet clair |
-| Sélectionnée | `aria-pressed="true"`, fond Indigo, texte blanc |
+| Sélectionnée | `aria-pressed="true"`, fond Indigo, texte blanc ; sur fond sombre, bordure Indigo clair |
 | Focus | anneau |
 | Désactivée | opacité 0,45 |
 
@@ -214,6 +214,7 @@ Les courbes :
 | Repos | rayon 14, bordure `--line`, `--sh-1` |
 | Survol (si cliquable) | `translateY(-2px)` et `--sh-2` en fondu par pseudo-élément (opacité) |
 | Focus | anneau sur la carte entière |
+| Retenue par un filtre (exemples de solutions) | fond Indigo comme la puce choisie, en fondu par pseudo-élément (opacité) ; titre blanc, catégorie Indigo clair ; l'illustration garde son fond habituel. Sur fond sombre, un liseré clair marque la carte (Indigo contre fond sombre : 2,9:1 seulement) |
 
 ### Champ de formulaire (phase 4)
 

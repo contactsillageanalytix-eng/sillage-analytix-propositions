@@ -52,6 +52,8 @@ h2,.sub,.hero h1,.slogan,.lead,.def .word,.def li{text-shadow:var(--halo)}
 .sw{background:rgba(30,27,75,.16)}
 .plan{background:rgba(79,70,229,.05)}
 .sc .viz{background:rgba(79,70,229,.08)}
+.sc.sel .viz{background:linear-gradient(rgba(79,70,229,.08),rgba(79,70,229,.08)),#fff}
+.sc.sel::after{box-shadow:0 16px 40px rgba(79,70,229,.3)}
 .v-mail i{background:#fff;box-shadow:var(--sh-2)}
 .v-type{background:#fff}
 .v-play i{background:rgba(30,27,75,.12)}

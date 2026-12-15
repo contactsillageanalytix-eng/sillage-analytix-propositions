@@ -159,7 +159,7 @@ footer .brand .wm{height:40px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{border:1px solid var(--line2);cursor:pointer;min-height:44px;padding:0 16px;border-radius:999px;background:var(--il);color:var(--ws);font-size:15px;font-weight:500;transition:transform .2s var(--ease)}
 .chip:hover{background:var(--il2)}
-.chip[aria-pressed=true]{background:var(--ws);border-color:var(--ws);color:var(--nuit)}
+.chip[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo-clair);color:#fff}
 .chip:active{transform:scale(.96)}
 .fboard{container-type:inline-size;margin-top:20px;padding:6px 20px;border-radius:var(--r-md);background:rgba(18,16,45,.82);box-shadow:0 0 0 1px var(--line) inset;display:grid}
 /* tableau du diagnostic : chaque reponse s'ecrit en vrai texte derriere le curseur des titres, ligne apres ligne */
@@ -247,7 +247,14 @@ footer .brand .wm{height:40px}
 .sc{position:relative;background:var(--glass);border-radius:var(--r);box-shadow:0 0 0 1px var(--line) inset;padding:16px;display:flex;flex-direction:column;gap:16px;transition:transform .45s var(--ease),opacity .4s var(--ease)}
 .sc::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 1px var(--line2) inset,var(--sh-3);opacity:0;transition:opacity .3s var(--ease);pointer-events:none}
 .sc:hover{transform:translateY(-5px)}.sc:hover::after{opacity:1}
-.sc.off{opacity:.22;transform:scale(.97)}
+/* filtre : les exemples du besoin choisi passent en Indigo, comme le bouton (calque en fondu, seule l'opacite bouge) */
+.sc::before{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--indigo);opacity:0;transition:opacity .25s var(--ease);pointer-events:none}
+.sc>*{position:relative}
+.sc h3,.sc .cat{transition:color 0s linear .1s}
+.sc.sel::before{opacity:1}
+.sc.sel::after{opacity:1;box-shadow:0 0 0 1px rgba(238,242,255,.5) inset,0 16px 40px rgba(79,70,229,.35)}
+.sc.sel h3{color:#fff}.sc.sel .cat{color:var(--indigo-clair)}
+.sc.sel .viz{background:linear-gradient(rgba(79,70,229,.16),rgba(79,70,229,.16)),var(--nuit)}
 .sc .viz{height:132px;border-radius:var(--r-md);background:rgba(79,70,229,.16);position:relative;overflow:hidden}
 .sc h3{font-size:19px;line-height:1.25;padding:0 4px}
 .sc .cat{font-size:13px;color:var(--lav);font-weight:500;padding:0 4px 4px;margin-top:auto}
@@ -1235,7 +1242,7 @@ $$('#sgrid .sc .viz, .panes').forEach(el => playIO.observe(el));
 $$('#filters .chip').forEach(b => b.addEventListener('click', () => {
   const c = b.dataset.c;
   $$('#filters .chip').forEach(x => x.setAttribute('aria-pressed', x === b));
-  $$('#sgrid .sc').forEach(s => { s.style.transitionDelay = '0ms'; s.classList.toggle('off', c !== 'all' && s.dataset.c !== c); });
+  $$('#sgrid .sc').forEach(s => { s.style.transitionDelay = '0ms'; s.classList.toggle('sel', c !== 'all' && s.dataset.c === c); });
 }));
 
 /* ---------- demo Analytix : glisser deposer ---------- */
