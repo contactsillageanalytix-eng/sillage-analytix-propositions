@@ -350,6 +350,8 @@ footer .brand .wm{height:40px}
 
 /* formation */
 .tgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:50px}
+.tlead{color:var(--ink)}
+.tcard.big .trole{margin:0 0 10px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#fff;opacity:.9}
 .tcard{background:var(--glass);border-radius:var(--r);box-shadow:0 0 0 1px var(--line) inset;padding:26px}
 .tcard.big{grid-row:span 2;background:linear-gradient(150deg,var(--ind),var(--vio));color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:30px;box-shadow:0 30px 70px -30px rgba(124,58,237,.75)}
 .tcard.big h3{font-size:clamp(28px,1.4rem + 1vw,34px);line-height:1.08}
@@ -358,9 +360,11 @@ footer .brand .wm{height:40px}
 .av{width:72px;height:72px;border-radius:50%;background:#fff;color:var(--ind);display:grid;place-items:center;font:400 26px var(--display);letter-spacing:-.02em}
 .num{font:var(--num-font);font-size:clamp(48px,2rem + 3.2vw,76px);line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums;background:linear-gradient(180deg,#fff,var(--lav));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-bottom:.06em}
 .tcard p{margin:8px 0 0;color:var(--soft)}
-.opco{grid-column:2/-1;display:flex;align-items:center;gap:16px;background:var(--il)}
-.opco svg{flex:none;width:28px;height:28px;color:var(--lav)}
-.opco p{color:var(--ink);margin:0}
+/* OPCO : information decisive, donc bandeau plein et contraste sur les deux themes (plus de fond translucide) */
+.opco{grid-column:1/-1;display:flex;align-items:center;gap:18px;background:var(--indigo-clair);box-shadow:0 0 0 1px rgba(79,70,229,.4) inset,0 22px 50px -22px rgba(79,70,229,.6)}
+.opco svg{flex:none;width:40px;height:40px;color:var(--indigo)}
+.opco p{color:var(--nuit);margin:0;font-size:clamp(16px,.95rem + .25vw,18px);line-height:1.5}
+.opco strong{font-weight:650;color:var(--indigo)}
 
 /* engagements */
 .cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:50px}
@@ -812,16 +816,17 @@ h1 em,h2 em,h3 em,.def li em,.mm em,.beat em{font-style:italic;font-weight:inher
   <div class="wrap">
     <p class="kick" data-r>Formation</p>
     <h2 class="split">Vos équipes apprennent <em>sur leurs propres tâches.</em></h2>
+    <p class="sub tlead" data-r>Nous formons vos équipes à l'intelligence artificielle. Les séances sont animées par un formateur professionnel, certifié Qualiopi.</p>
     <div class="tgrid" id="tgrid">
       <div class="tcard big" data-r>
         <div class="av" aria-hidden="true">JB</div>
-        <div><h3>Jonathan Ben Simon</h3><p>Expert en IA : formation, intégration et conseil. Formateur certifié Qualiopi.</p><p style="margin-top:16px"><a href="https://www.linkedin.com/in/jonathan-ben-simon-5591282b9/" target="_blank" rel="noopener">Voir son profil LinkedIn</a></p></div>
+        <div><p class="trole">Votre formateur</p><h3>Jonathan Ben Simon</h3><p>Expert en IA : formation, intégration et conseil. Formateur certifié Qualiopi.</p><p style="margin-top:16px"><a href="https://www.linkedin.com/in/jonathan-ben-simon-5591282b9/" target="_blank" rel="noopener">Voir son profil LinkedIn</a></p></div>
       </div>
       <div class="tcard" data-r><div class="num" data-to="500" data-pre="+">0</div><p>personnes formées</p></div>
       <div class="tcard" data-r><div class="num" data-to="95" data-suf=" %">0</div><p>de satisfaction</p></div>
       <div class="tcard" data-r><div class="num" data-to="10" data-suf=" ans">0</div><p>de pédagogie</p></div>
       <div class="tcard" data-r><div class="num" data-to="40">0</div><p>organisations accompagnées</p></div>
-      <div class="tcard opco" data-r><svg viewBox="0 0 24 24"><use href="#chk"/></svg><p>La certification Qualiopi peut ouvrir droit à une prise en charge par votre OPCO. Le montant varie selon l'OPCO : nous vérifions avec vous avant le début.</p></div>
+      <div class="tcard opco" data-r><svg viewBox="0 0 24 24"><use href="#chk"/></svg><p>La certification Qualiopi peut ouvrir droit à une <strong>prise en charge par votre OPCO</strong>. Le montant varie selon l'OPCO : nous vérifions avec vous avant le début.</p></div>
     </div>
   </div>
 </section>

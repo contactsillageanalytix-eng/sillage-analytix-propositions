@@ -215,6 +215,7 @@ Les courbes :
 | Survol (si cliquable) | `translateY(-2px)` et `--sh-2` en fondu par pseudo-élément (opacité) |
 | Focus | anneau sur la carte entière |
 | Retenue par un filtre (exemples de solutions) | fond Indigo comme la puce choisie, en fondu par pseudo-élément (opacité) ; titre blanc, catégorie Indigo clair ; l'illustration garde son fond habituel. Sur fond sombre, un liseré clair marque la carte (Indigo contre fond sombre : 2,9:1 seulement) |
+| Information clé (OPCO, section Formation) | bandeau plein sur toute la largeur, fond Indigo clair opaque, texte Nuit (14,3:1), passage décisif en Indigo gras (5,6:1), coche Indigo. Même rendu sur fond sombre et sur fond clair : plus de fond translucide |
 
 ### Champ de formulaire (phase 4)
 
@@ -278,3 +279,5 @@ Le garde-fou contenu signalera ces trois points comme des écarts. Sans accord d
 Aucune de ces décisions ne modifie le texte : le garde-fou reste à zéro écart sur P2, P3 et P4.
 
 **Décision du 15/12/2026 : les quatre versions sont gardées** (P2 Nuit, P3 Éclaircie, P4 Cap et sa version claire). Elles restent liées : toute correction se fait dans P2, puis les scripts de `outils/` la reportent sur les trois autres. Une seule pourra servir d'accueil à une même adresse : le choix se fera à la mise en ligne.
+
+**Ajout de texte demandé le 15/12/2026 (section Formation), formulation à valider :** pour dire d'abord ce que l'on propose, puis présenter le formateur, deux textes nouveaux. Sous le titre : « Nous formons vos équipes à l'intelligence artificielle. Les séances sont animées par un formateur professionnel, certifié Qualiopi. » Au-dessus du nom de Jonathan Ben Simon : « Votre formateur ». Rien n'est retiré ni déplacé ; dans la phrase sur l'OPCO, « prise en charge par votre OPCO » est seulement mise en gras. Les références des quatre instantanés en tiennent compte.
