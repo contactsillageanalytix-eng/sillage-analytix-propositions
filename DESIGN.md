@@ -275,3 +275,5 @@ Le garde-fou contenu signalera ces trois points comme des écarts. Sans accord d
 - **Point 3, mots mis en valeur** : italique conservée. L'italique serif d'origine est déjà remplacée par la vraie italique d'Inter (fichier dédié, pas d'italique simulée), en lavande : même famille, un changement de ton sans rupture de style. La retirer aplatirait les titres.
 
 Aucune de ces décisions ne modifie le texte : le garde-fou reste à zéro écart sur P2, P3 et P4.
+
+**Décision du 15/12/2026 : les quatre versions sont gardées** (P2 Nuit, P3 Éclaircie, P4 Cap et sa version claire). Elles restent liées : toute correction se fait dans P2, puis les scripts de `outils/` la reportent sur les trois autres. Une seule pourra servir d'accueil à une même adresse : le choix se fera à la mise en ligne.
