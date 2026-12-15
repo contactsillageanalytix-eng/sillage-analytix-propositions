@@ -49,7 +49,7 @@ AVANT LA MISE EN LIGNE
   A_REMPLACER_PAR_VOTRE_CLE_WEB3FORMS par la clé du site actuel. Sans elle,
   un envoi affiche le message d'erreur prévu et n'arrive pas.
   Image de partage : le site pointe vers https://sillage-analytix.fr/og-image.png.
-  Une version avec le nouveau logo est prête : assets/og/og-image.png (1200 x 630).
+  Une version avec le logo officiel est prête : assets/og/og-image.png (1200 x 630).
   La déposer à cette même adresse ; rien à changer dans les pages.
 
 ASSETS
@@ -57,7 +57,10 @@ ASSETS
   storm-indigo-* : vidéo et images d'attente de P2. storm-eclaircie-* : celles de P3.
   boat-indigo : le bateau détouré, point de départ du sillage (P2, P3).
   storm-or-* : ancienne version dorée, plus utilisée par aucune page.
-  logo/ : logo et icône officiels (outils/logo/construire-logo.py les régénère).
+  logo/ : logo (clair, sombre) et icônes (Violet, Nuit) officiels, tirés des PDF
+    fournis (outils/logo/sources/). Pour les refaire :
+      python3 outils/logo/extraire-traces.py   (demande pdftocairo, paquet poppler-utils)
+      python3 outils/logo/construire-logo.py
   La page choisit la taille de vidéo selon l'écran.
   Vidéo source : sea-storm, GetLayers (getlayers.ai). Licence à archiver.
 

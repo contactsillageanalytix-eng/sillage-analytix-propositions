@@ -23,12 +23,29 @@ Maquettes de la section d'accueil : `maquettes/p2-nuit.html`, `maquettes/p3-ecla
 
 | Nom | Valeur | Origine | Usage |
 |---|---|---|---|
-| Lavande | `#A98BF2` | fin du dégradé du logo | accent et focus **sur fond sombre uniquement** |
-| Départ du logo | `#5B4FE6` | début du dégradé du logo | dégradés décoratifs |
+| Lavande | `#A98BF2` | fin du dégradé de l'ancien logo | accent et focus **sur fond sombre uniquement** |
+| Lilas du logo | `#A78BFA` | logo officiel | sur fond sombre : I, Λ, étincelle et traînée du milieu ; sur fond clair : traînée du haut |
+| Lilas clair du logo | `#C4B5FD` | logo officiel | traînées du logo |
 | Nuit profonde | `#12102D` | Nuit plus 40 % de noir | fonds derrière la vidéo uniquement |
 | Texte teinté | `rgba(30, 27, 75, .74)` | Nuit à 74 % | texte secondaire sur fond teinté, trame ou dégradé clair |
 
 Aucune autre couleur n'est permise. Les transparences des couleurs ci-dessus sont autorisées.
+
+### Logo officiel (fichiers fournis le 15 décembre 2026)
+
+Sources : `outils/logo/sources/*.pdf`. `outils/logo/extraire-traces.py` en tire les tracés (`traces.json`), `outils/logo/construire-logo.py` écrit les fichiers de `assets/logo/` :
+
+| Fichier | Usage |
+|---|---|
+| `sillage-analytix-logo-clair.svg` | logo complet sur fond clair (encre Nuit, accents Violet) |
+| `sillage-analytix-logo-sombre.svg` | logo complet sur fond sombre (blanc, accents Lilas) ; image de partage |
+| `sillage-analytix-icone.svg` | icône Violet : favicon, repli du pied de page sans WebGL |
+| `sillage-analytix-icone-indigo.svg` | icône sur fond Nuit |
+| `symbole-logo.svg.txt` | le `<symbol id="wordmark">` collé dans les pages |
+
+- Dans les pages, le symbole prend ses couleurs de variables CSS : `color` pour l'encre, `--wm-acc` (I, Λ, étincelle, traînée du milieu), `--wm-t1` et `--wm-t3` (traînées du haut et du bas), `--wm-sub` (ANALYTI).
+- Le Nuit des PDF (`#1E1A4D`) est ramené au Nuit de la charte (`#1E1B4B`).
+- En fin de page, le nuage de points dessine l'icône : le A plein et lumineux, les trois traînées plus pâles, le carré arrondi à peine visible.
 
 ### Thèmes
 
@@ -137,7 +154,7 @@ Les courbes :
 - aucune vidéo, le poster fixe la remplace ;
 - aucune boucle ;
 - les mots signature, le tableau et les textes sont affichés d'emblée, sans curseur ; les traits (sous les mots en italique et sous les mots signature) restent ;
-- P4 affiche les 5 arcs fixes du logo.
+- P4 affiche le ciel immobile ; seul le fondu vers la suite du site reste.
 
 **Vidéo :**
 - chargée après le premier affichage, au repos du navigateur, jamais en économie de données ni en 2G ou 3G ;
