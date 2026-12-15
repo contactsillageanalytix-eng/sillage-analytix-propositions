@@ -1344,6 +1344,15 @@ $$('#filters .chip').forEach(b => b.addEventListener('click', () => {
   const c = b.dataset.c;
   $$('#filters .chip').forEach(x => x.setAttribute('aria-pressed', x === b));
   $$('#sgrid .sc').forEach(s => { s.style.transitionDelay = '0ms'; s.classList.toggle('sel', c !== 'all' && s.dataset.c === c); });
+  /* cartes empilees (mobile, tablette) : on descend jusqu'a la premiere carte retenue si elle n'est pas entierement a l'ecran,
+     juste sous le menu et au-dessus de la barre d'action. Le focus reste sur le bouton. */
+  const first = $('#sgrid .sc.sel'), grid = $('#sgrid');
+  if (!first || getComputedStyle(grid).gridTemplateColumns.split(' ').length >= 4) return;
+  const nav = $('.nav'), mb = $('.mbar'), r = first.getBoundingClientRect();
+  const top = (nav ? nav.getBoundingClientRect().bottom : 0) + 12;
+  const mr = mb && getComputedStyle(mb).display !== 'none' ? mb.getBoundingClientRect() : null;
+  const bottom = (mr && mr.top < innerHeight ? mr.top : innerHeight) - 12;
+  if (r.top < top || r.bottom > bottom) SA.scrollToY(scrollY + r.top - top);
 }));
 
 /* ---------- demo Analytix : glisser deposer ---------- */
