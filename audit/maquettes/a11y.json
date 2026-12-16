@@ -1,0 +1,2753 @@
+{
+ "maquettes/p2-nuit.html": {
+  "375": {
+   "axe": {
+    "violations": [],
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "n": 18,
+      "nodes": [
+       ".brand · Element's background color could not be determined because element contains an image node",
+       ".lang · Element's background color could not be determined because element contains an image node",
+       ".tile:nth-child(1) · Element content is too short to determine if it is actual text content",
+       ".tile:nth-child(2) · Element content is too short to determine if it is actual text content",
+       ".tile:nth-child(3) · Element content is too short to determine if it is actual text content",
+       ".tile:nth-child(4) · Element content is too short to determine if it is actual text content"
+      ]
+     }
+    ]
+   },
+   "tabs": [
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    }
+   ]
+  },
+  "1280": {
+   "axe": {
+    "violations": [],
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "n": 21,
+      "nodes": [
+       ".brand · Element's background color could not be determined because element contains an image node",
+       "nav > a[href$=\"#approche\"] · Element's background color could not be determined because element contains an image node",
+       "nav > a[href$=\"#solutions\"] · Element's background color could not be determined because element contains an image node",
+       "nav > a[href$=\"#formation\"] · Element's background color could not be determined because element contains an image node",
+       "nav > a[href$=\"#exemple\"] · Element's background color could not be determined because element contains an image node",
+       "nav > a[href$=\"#questions\"] · Element's background color could not be determined because element contains an image node"
+      ]
+     }
+    ]
+   },
+   "tabs": [
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(169, 139, 242) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null
+   ]
+  }
+ },
+ "maquettes/p3-eclaircie.html": {
+  "375": {
+   "axe": {
+    "violations": [],
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "n": 14,
+      "nodes": [
+       ".brand · Element's background color could not be determined due to a background gradient",
+       ".lang · Element's background color could not be determined due to a background gradient",
+       "h1 · Element's background color could not be determined due to a background gradient",
+       "em · Element's background color could not be determined due to a background gradient",
+       ".slogan · Element's background color could not be determined due to a background gradient",
+       ".lead · Element's background color could not be determined due to a background gradient"
+      ]
+     }
+    ]
+   },
+   "tabs": [
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    }
+   ]
+  },
+  "1280": {
+   "axe": {
+    "violations": [],
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "n": 20,
+      "nodes": [
+       ".brand · Element's background color could not be determined due to a background gradient",
+       "nav > a[href$=\"#approche\"] · Element's background color could not be determined due to a background gradient",
+       "nav > a[href$=\"#solutions\"] · Element's background color could not be determined due to a background gradient",
+       "nav > a[href$=\"#formation\"] · Element's background color could not be determined due to a background gradient",
+       "nav > a[href$=\"#exemple\"] · Element's background color could not be determined due to a background gradient",
+       "nav > a[href$=\"#questions\"] · Element's background color could not be determined due to a background gradient"
+      ]
+     }
+    ]
+   },
+   "tabs": [
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null
+   ]
+  }
+ },
+ "maquettes/p4-onde.html": {
+  "375": {
+   "axe": {
+    "violations": [],
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "n": 16,
+      "nodes": [
+       ".tile:nth-child(1) · Element's background color could not be determined due to a pseudo element",
+       ".tile:nth-child(2) · Element's background color could not be determined due to a pseudo element",
+       ".tile:nth-child(3) · Element's background color could not be determined due to a pseudo element",
+       ".tile:nth-child(4) · Element's background color could not be determined due to a pseudo element",
+       ".tile:nth-child(5) · Element's background color could not be determined due to a pseudo element",
+       ".tile:nth-child(6) · Element's background color could not be determined due to a pseudo element"
+      ]
+     }
+    ]
+   },
+   "tabs": [
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "343x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "button#burger.burger",
+     "text": "Ouvrir le menu",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    }
+   ]
+  },
+  "1280": {
+   "axe": {
+    "violations": [],
+    "incomplete": [
+     {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "n": 24,
+      "nodes": [
+       ".brand · Element's background color could not be determined due to a background gradient",
+       "nav > a[href$=\"#approche\"] · Element's background color could not be determined due to a background gradient",
+       "nav > a[href$=\"#solutions\"] · Element's background color could not be determined due to a background gradient",
+       "nav > a[href$=\"#formation\"] · Element's background color could not be determined due to a background gradient",
+       "nav > a[href$=\"#exemple\"] · Element's background color could not be determined due to a background gradient",
+       "nav > a[href$=\"#questions\"] · Element's background color could not be determined due to a background gradient"
+      ]
+     }
+    ]
+   },
+   "tabs": [
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null,
+    {
+     "el": "a.skip",
+     "text": "Aller au contenu",
+     "focusStyle": "outline rgb(255, 255, 255) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "149x44"
+    },
+    {
+     "el": "a.brand",
+     "text": "Sillage-Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "159x44"
+    },
+    {
+     "el": "a",
+     "text": "Notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "134x44"
+    },
+    {
+     "el": "a",
+     "text": "Solutions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "89x44"
+    },
+    {
+     "el": "a",
+     "text": "Formation",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a",
+     "text": "Analytix",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "80x44"
+    },
+    {
+     "el": "a",
+     "text": "Questions",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "95x44"
+    },
+    {
+     "el": "a.lang",
+     "text": "EN",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "44x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver un point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "214x44"
+    },
+    {
+     "el": "a.btn",
+     "text": "Réserver mon point gratuit",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "265x52"
+    },
+    {
+     "el": "a.btn",
+     "text": "Découvrir notre approche",
+     "focusStyle": "outline rgb(79, 70, 229) 2px",
+     "opacity": 1,
+     "inView": true,
+     "size": "233x52"
+    },
+    null
+   ]
+  }
+ }
+}

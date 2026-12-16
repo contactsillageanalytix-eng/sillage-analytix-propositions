@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="fr" data-theme="clair" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette P4 · Onde · Sillage-Analytix</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
+<link rel="icon" type="image/svg+xml" href="../assets/logo/sillage-analytix-logo.svg">
+<link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<style>
+/* ---------- Héros P4 · Onde (direction maison, sans vidéo) ---------- */
+body { background: var(--blanc); }
+.hero { position: relative; overflow: hidden; padding: calc(var(--nav-h) + var(--s-3)) 0 var(--s-8); }
+.hero::before {
+  /* trame de points, estompée */
+  content: ''; position: absolute; inset: 0; z-index: -1;
+  background-image: radial-gradient(rgba(79, 70, 229, .13) 1px, transparent 1.4px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(70% 60% at 75% 45%, #000 0%, transparent 75%);
+  mask-image: radial-gradient(70% 60% at 75% 45%, #000 0%, transparent 75%);
+}
+.hero-grid { display: grid; gap: var(--s-4); align-items: center; }
+.hero h1 { max-width: 16ch; font-size: min(var(--fs-display), 8.2svh); }
+.hero h1 em {
+  background: linear-gradient(95deg, var(--indigo) 0%, var(--violet) 70%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.tiles { display: flex; gap: 6px; margin-bottom: var(--s-5); perspective: 600px; }
+.tile {
+  position: relative; display: grid; place-items: center; width: 30px; height: 38px; border-radius: 7px;
+  background: linear-gradient(160deg, var(--logo-depart), var(--lavande)); color: var(--blanc);
+  font-size: 1rem; font-weight: 560; line-height: 1; box-shadow: 0 6px 14px -6px rgba(79, 70, 229, .7);
+}
+.tile::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: rgba(30, 27, 75, .18); }
+.js .tile { opacity: 0; transform: rotateX(-90deg); animation: flip .7s var(--ease-out) forwards; animation-delay: calc(150ms + var(--i) * 70ms); }
+@keyframes flip { to { opacity: 1; transform: none; } }
+.slogan { margin-top: var(--s-5); font-size: var(--fs-h3); font-weight: var(--fw-title); line-height: 1.3; color: var(--nuit); letter-spacing: -.015em; }
+.lead { margin-top: var(--s-4); max-width: 52ch; color: var(--text-2-teinte); font-size: var(--fs-lead); line-height: 1.55; }
+.ctas { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-6); }
+.hero .proof { margin-top: var(--s-5); color: var(--text-2-teinte); }
+.hero .proof svg { color: var(--indigo); }
+
+/* scène : le logo vivant */
+.scene { position: relative; order: -1; height: 104px; margin: 0 calc(-1 * var(--gutter)); }
+.scene svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.helm { transform-box: view-box; transform-origin: 90px 300px; will-change: transform; }
+.wave { transform-box: view-box; transform-origin: 90px 300px; transform: scale(.1); opacity: 0; animation: wave 6s linear infinite; animation-delay: calc(var(--i) * -1s); }
+@keyframes wave {
+  0% { transform: scale(.1); opacity: 0; }
+  10% { opacity: 1; }
+  78% { opacity: .95; }
+  100% { transform: scale(1); opacity: 0; }
+}
+.dot { transform-box: fill-box; transform-origin: center; opacity: .22; animation: ping 1s var(--ease-out) infinite; animation-delay: var(--d); }
+@keyframes ping { 0% { opacity: 1; transform: scale(1.6); } 35% { opacity: .22; transform: scale(1); } 100% { opacity: .22; transform: scale(1); } }
+.origin-halo { transform-box: fill-box; transform-origin: center; animation: halo 2s var(--ease-out) infinite; }
+@keyframes halo { from { transform: scale(.6); opacity: .7; } to { transform: scale(2.6); opacity: 0; } }
+.is-paused .wave, .is-paused .dot, .is-paused .origin-halo, .is-paused .tile { animation-play-state: paused; }
+
+@media (max-width: 639px) { .ctas .btn { width: 100%; } }
+@media (min-width: 640px) { .scene { height: 190px; } }
+@media (min-width: 1024px) {
+  .hero { min-height: 100svh; display: flex; align-items: center; padding: calc(var(--nav-h) + var(--s-6)) 0 var(--s-7); }
+  .hero-grid { grid-template-columns: 1.2fr .8fr; gap: var(--s-5); }
+  .hero h1 { max-width: 17ch; }
+  .scene { order: 0; height: auto; aspect-ratio: 1; margin: 0 calc(-1 * var(--gutter)) 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wave { animation: none; opacity: 0; }
+  .dot, .origin-halo { animation: none; }
+  .js .tile { opacity: 1; transform: none; animation: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".14"/><path d="M8 12.5l2.6 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Sillage-Analytix, accueil"><img src="../assets/logo/sillage-analytix-logo.svg" width="30" height="30" alt="">Sillage-Analytix</a>
+    <nav class="nav-links" aria-label="Navigation principale"><a href="#approche">Notre approche</a><a href="#solutions">Solutions</a><a href="#formation">Formation</a><a href="#exemple">Analytix</a><a href="#questions">Questions</a></nav>
+    <a class="lang" href="#" lang="en" title="English">EN</a>
+    <a class="btn btn--primary btn--sm" href="#contact">Réserver un point gratuit</a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" inert>
+  <button class="burger menu-close" aria-label="Fermer le menu"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <a href="#approche">Notre approche</a><a href="#solutions">Solutions</a><a href="#formation">Formation</a><a href="#exemple">Analytix</a><a href="#questions">Questions</a>
+  <a class="btn btn--primary" href="#contact">Réserver un point gratuit</a>
+</div>
+
+<main id="main">
+  <section class="hero" id="top" data-anim-scope>
+    <div class="wrap hero-grid" data-reveal-root>
+      <div class="hero-copy">
+        <div class="tiles" role="img" aria-label="Sillage"><span class="tile" style="--i:0" aria-hidden="true">S</span><span class="tile" style="--i:1" aria-hidden="true">I</span><span class="tile" style="--i:2" aria-hidden="true">L</span><span class="tile" style="--i:3" aria-hidden="true">L</span><span class="tile" style="--i:4" aria-hidden="true">A</span><span class="tile" style="--i:5" aria-hidden="true">G</span><span class="tile" style="--i:6" aria-hidden="true">E</span></div>
+        <h1 class="t-display">L'intelligence artificielle au service des entreprises, <em>à Lyon et en Auvergne-Rhône-Alpes.</em></h1>
+        <p class="slogan" data-reveal style="--i:1">Vous tenez la barre. On s'occupe du reste.</p>
+        <p class="lead" data-reveal style="--i:2">Nous aidons les entreprises à utiliser l'IA pour gagner du temps, avec un formateur certifié Qualiopi, sans remplacer l'humain. Tout commence par un point gratuit d'une heure, en visio.</p>
+        <div class="ctas" data-reveal style="--i:3"><a class="btn btn--primary" href="#contact">Réserver mon point gratuit <svg aria-hidden="true"><use href="#arr"/></svg></a><a class="btn btn--secondary" href="#approche">Découvrir notre approche</a></div>
+        <div class="proof" data-reveal style="--i:4"><span><svg aria-hidden="true"><use href="#chk"/></svg>Formations IA</span><span><svg aria-hidden="true"><use href="#chk"/></svg>Agents et automatisations</span><span><svg aria-hidden="true"><use href="#chk"/></svg>Applications et sites internet</span></div>
+      </div>
+
+      <div class="scene" id="scene" aria-hidden="true">
+        <svg id="svg" viewBox="0 0 600 600" preserveAspectRatio="xMinYMid meet">
+          <defs>
+            <linearGradient id="cone" x1="90" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4F46E5" stop-opacity=".16"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient>
+            <linearGradient id="arc" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7C3AED"/><stop offset=".5" stop-color="#4F46E5"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+          </defs>
+          <g class="helm" id="helm">
+            <path d="M90 300L600 -34V634Z" fill="url(#cone)"/>
+            <g id="waves" fill="none" stroke="url(#arc)" stroke-linecap="round"></g>
+            <g id="dots" fill="#4F46E5"></g>
+          </g>
+          <circle class="origin-halo" cx="90" cy="300" r="10" fill="none" stroke="#4F46E5" stroke-width="2"/>
+          <circle cx="90" cy="300" r="7" fill="#4F46E5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="../js/site.js"></script>
+<script>
+(() => {
+  const NS = 'http://www.w3.org/2000/svg';
+  const O = { x: 90, y: 300 }, R = 500, A = Math.atan(.655), PERIOD = 6, N = 6;
+  const waves = document.getElementById('waves'), dots = document.getElementById('dots');
+  const x = O.x + R * Math.cos(A), y1 = O.y - R * Math.sin(A), y2 = O.y + R * Math.sin(A);
+  const d = `M${x.toFixed(1)} ${y1.toFixed(1)}A${R} ${R} 0 0 1 ${x.toFixed(1)} ${y2.toFixed(1)}`;
+  /* ondes : épaisseur proportionnelle au rayon, comme dans le logo */
+  for (let i = 0; i < N; i++) {
+    const p = document.createElementNS(NS, 'path');
+    p.setAttribute('d', d); p.setAttribute('stroke-width', '26');
+    p.setAttribute('class', 'wave'); p.style.setProperty('--i', i);
+    waves.append(p);
+  }
+  /* version calme : les 5 arcs fixes du logo */
+  if (SA.reducedMotion()) {
+    [[.23, .49], [.4, .62], [.59, .75], [.79, .88], [1, 1]].forEach(([s, o]) => {
+      const p = document.createElementNS(NS, 'path');
+      p.setAttribute('d', d); p.setAttribute('stroke-width', '26'); p.setAttribute('opacity', o);
+      p.setAttribute('transform', `translate(${O.x} ${O.y}) scale(${s}) translate(${-O.x} ${-O.y})`);
+      waves.append(p);
+    });
+  }
+  /* points de données : chacun s'allume quand une onde le traverse */
+  let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  for (let i = 0; i < 26; i++) {
+    const r = 120 + rnd() * 360, a = (rnd() * 2 - 1) * A * .82;
+    const c = document.createElementNS(NS, 'circle');
+    c.setAttribute('cx', (O.x + r * Math.cos(a)).toFixed(1)); c.setAttribute('cy', (O.y + r * Math.sin(a)).toFixed(1));
+    c.setAttribute('r', (2.2 + r / 160).toFixed(1)); c.setAttribute('class', 'dot');
+    const t = ((r / R - .1) / .9) * PERIOD; // instant où l'onde atteint ce rayon
+    c.style.setProperty('--d', (t % (PERIOD / N)).toFixed(3) + 's');
+    dots.append(c);
+  }
+  /* la barre : le cône suit doucement le pointeur (desktop, mouvement autorisé) */
+  const helm = document.getElementById('helm'), hero = document.getElementById('top');
+  if (!SA.reducedMotion() && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    let target = 0, cur = 0, raf = 0;
+    const tick = () => {
+      cur += (target - cur) * .08;
+      helm.style.transform = `rotate(${cur.toFixed(3)}deg)`;
+      raf = Math.abs(target - cur) > .01 ? requestAnimationFrame(tick) : 0;
+    };
+    hero.addEventListener('pointermove', e => {
+      const r = hero.getBoundingClientRect();
+      target = ((e.clientY - r.top) / r.height - .5) * 14;
+      if (!raf) raf = requestAnimationFrame(tick);
+    }, { passive: true });
+    hero.addEventListener('pointerleave', () => { target = 0; if (!raf) raf = requestAnimationFrame(tick); });
+  }
+})();
+</script>
+</body>
+</html>
